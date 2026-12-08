@@ -28,7 +28,7 @@
 				<width>380</width>
 				<height>780</height>
 				<itemgap>8</itemgap>
-				<onup>9000</onup>
+				<onup>9001</onup>
 				<onright>5</onright>
 			</control>
 
@@ -42,7 +42,7 @@
 				<pagecontrol>60</pagecontrol>
 				<onleft>3</onleft>
 				<onright>60</onright>
-				<onup>9000</onup>
+				<onup>9001</onup>
 			</control>
 
 			<control type="scrollbar" id="60">

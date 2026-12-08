@@ -37,6 +37,22 @@
 		<animation effect="zoom" start="104" end="100" center="auto" time="150" tween="cubic" easing="out">UnFocus</animation>
 	</include>
 
+	<!-- Reusable Directional Down Target from Top Navigation Bar -->
+	<include name="TopBarOnDown">
+		<ondown condition="Control.IsVisible(5100) + Integer.IsGreater(Container(5100).NumItems,0)">5100</ondown>
+		<ondown condition="Control.IsVisible(5101) + Integer.IsGreater(Container(5101).NumItems,0)">5101</ondown>
+		<ondown condition="Control.IsVisible(5200) + Integer.IsGreater(Container(5200).NumItems,0)">5200</ondown>
+		<ondown condition="Control.IsVisible(5201) + Integer.IsGreater(Container(5201).NumItems,0)">5201</ondown>
+		<ondown condition="Control.IsVisible(5301)">5301</ondown>
+		<ondown condition="Control.IsVisible(50)">50</ondown>
+		<ondown condition="Control.IsVisible(51)">51</ondown>
+		<ondown condition="Control.IsVisible(9100)">9100</ondown>
+		<ondown condition="Control.IsVisible(9200)">9200</ondown>
+		<ondown condition="Control.IsVisible(3)">3</ondown>
+		<ondown>5301</ondown>
+		<onup condition="Control.IsVisible(5301)">5301</onup>
+	</include>
+
 	<!-- Top Navigation Bar (Height: 70px) -->
 	<include name="TopNavigationBar">
 		<param name="active_tab" default="home"/>
@@ -130,12 +146,6 @@
 					<orientation>horizontal</orientation>
 					<align>center</align>
 					<itemgap>18</itemgap>
-					<ondown condition="Integer.IsGreater(Container(5100).NumItems,0)">5100</ondown>
-					<ondown condition="Integer.IsGreater(Container(5101).NumItems,0)">5101</ondown>
-					<ondown condition="Integer.IsGreater(Container(5200).NumItems,0)">5200</ondown>
-					<ondown condition="Integer.IsGreater(Container(5201).NumItems,0)">5201</ondown>
-					<ondown>5300</ondown>
-					<onup>5300</onup>
 
 					<!-- TAB 1: ACCUEIL -->
 					<control type="group" id="9011">
@@ -154,6 +164,9 @@
 							<texturefocus/>
 							<texturenofocus/>
 							<label>ACCUEIL</label>
+							<onleft>9007</onleft>
+							<onright>9002</onright>
+							<include>TopBarOnDown</include>
 							<onclick>ActivateWindow(Home)</onclick>
 						</control>
 						<control type="image">
@@ -183,6 +196,9 @@
 							<texturefocus/>
 							<texturenofocus/>
 							<label>FILM</label>
+							<onleft>9001</onleft>
+							<onright>9003</onright>
+							<include>TopBarOnDown</include>
 							<onclick>ActivateWindow(1111)</onclick>
 						</control>
 						<control type="image">
@@ -212,6 +228,9 @@
 							<texturefocus/>
 							<texturenofocus/>
 							<label>SÉRIE</label>
+							<onleft>9002</onleft>
+							<onright>9004</onright>
+							<include>TopBarOnDown</include>
 							<onclick>ActivateWindow(1112)</onclick>
 						</control>
 						<control type="image">
@@ -241,6 +260,9 @@
 							<texturefocus/>
 							<texturenofocus/>
 							<label>DESSINS ANIMÉS</label>
+							<onleft>9003</onleft>
+							<onright>9005</onright>
+							<include>TopBarOnDown</include>
 							<onclick>ActivateWindow(1113)</onclick>
 						</control>
 						<control type="image">
@@ -270,6 +292,9 @@
 							<texturefocus/>
 							<texturenofocus/>
 							<label>DIRECT</label>
+							<onleft>9004</onleft>
+							<onright>9007</onright>
+							<include>TopBarOnDown</include>
 							<onclick>ActivateWindow(1114)</onclick>
 						</control>
 						<control type="image">
@@ -293,6 +318,9 @@
 							<height>36</height>
 							<texturefocus colordiffuse="AccentCyan">icons/settings.png</texturefocus>
 							<texturenofocus colordiffuse="TextSecondary">icons/settings.png</texturenofocus>
+							<onleft>9005</onleft>
+							<onright>9001</onright>
+							<include>TopBarOnDown</include>
 							<onclick>ActivateWindow(Settings)</onclick>
 						</control>
 						<control type="image">
@@ -327,6 +355,8 @@
 		<param name="icon"/>
 		<param name="label"/>
 		<param name="onclick"/>
+		<param name="onleft" default="5301"/>
+		<param name="onright" default="5302"/>
 		<definition>
 			<control type="group">
 				<width>275</width>
@@ -340,12 +370,14 @@
 					<texturefocus colordiffuse="CardBgFocus">white.png</texturefocus>
 					<texturenofocus colordiffuse="CardBg">white.png</texturenofocus>
 					<onclick>$PARAM[onclick]</onclick>
-					<onup condition="Integer.IsGreater(Container(5200).NumItems,0)">5200</onup>
-					<onup condition="Integer.IsGreater(Container(5201).NumItems,0)">5201</onup>
-					<onup condition="Integer.IsGreater(Container(5100).NumItems,0)">5100</onup>
-					<onup condition="Integer.IsGreater(Container(5101).NumItems,0)">5101</onup>
-					<onup>9000</onup>
-					<ondown>9000</ondown>
+					<onleft>$PARAM[onleft]</onleft>
+					<onright>$PARAM[onright]</onright>
+					<onup condition="Control.IsVisible(5200) + Integer.IsGreater(Container(5200).NumItems,0)">5200</onup>
+					<onup condition="Control.IsVisible(5201) + Integer.IsGreater(Container(5201).NumItems,0)">5201</onup>
+					<onup condition="Control.IsVisible(5100) + Integer.IsGreater(Container(5100).NumItems,0)">5100</onup>
+					<onup condition="Control.IsVisible(5101) + Integer.IsGreater(Container(5101).NumItems,0)">5101</onup>
+					<onup>9001</onup>
+					<ondown>9001</ondown>
 				</control>
 				<!-- Subtle 1px border (unfocused) -->
 				<control type="image">

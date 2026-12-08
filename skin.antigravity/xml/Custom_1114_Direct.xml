@@ -75,8 +75,8 @@
 				<orientation>vertical</orientation>
 				<pagecontrol>60</pagecontrol>
 				<scrolltime tween="cubic" easing="out">180</scrolltime>
-				<onup>9000</onup>
-				<ondown>5300</ondown>
+				<onup>9001</onup>
+				<ondown>5301</ondown>
 				<onright>60</onright>
 
 				<itemlayout width="298" height="232">
@@ -214,10 +214,12 @@
 					<orientation>horizontal</orientation>
 					<itemgap>28</itemgap>
 					<onup>5100</onup>
-					<ondown>9000</ondown>
+					<ondown>9001</ondown>
 
 					<include content="VStreamShortcutButton">
 						<param name="id" value="5301"/>
+						<param name="onleft" value="5306"/>
+						<param name="onright" value="5302"/>
 						<param name="icon" value="icons/tv.png"/>
 						<param name="label" value="LISTE COMPLÈTE"/>
 						<param name="onclick" value="ActivateWindow(Videos,&quot;plugin://plugin.video.vstream/?site=vavoo&amp;function=showLiveTV&amp;group=France&amp;siteUrl=https%3A%2F%2Fvavoo.cc%2Flive%2Fcatalog%2Flive%2Fchannels.json&quot;,return)"/>
@@ -225,6 +227,8 @@
 
 					<include content="VStreamShortcutButton">
 						<param name="id" value="5302"/>
+						<param name="onleft" value="5301"/>
+						<param name="onright" value="5303"/>
 						<param name="icon" value="icons/star.png"/>
 						<param name="label" value="SPORTS"/>
 						<param name="onclick" value="ActivateWindow(Videos,&quot;plugin://plugin.video.vstream/?site=vavoo&amp;function=showGenresTV&amp;siteUrl=sport&quot;,return)"/>
@@ -232,6 +236,8 @@
 
 					<include content="VStreamShortcutButton">
 						<param name="id" value="5303"/>
+						<param name="onleft" value="5302"/>
+						<param name="onright" value="5304"/>
 						<param name="icon" value="icons/film.png"/>
 						<param name="label" value="DOCUMENTAIRES"/>
 						<param name="onclick" value="ActivateWindow(Videos,&quot;plugin://plugin.video.vstream/?site=vavoo&amp;function=showGenresTV&amp;siteUrl=doc&quot;,return)"/>
@@ -239,6 +245,8 @@
 
 					<include content="VStreamShortcutButton">
 						<param name="id" value="5304"/>
+						<param name="onleft" value="5303"/>
+						<param name="onright" value="5305"/>
 						<param name="icon" value="icons/sparkle.png"/>
 						<param name="label" value="JEUNESSE"/>
 						<param name="onclick" value="ActivateWindow(Videos,&quot;plugin://plugin.video.vstream/?site=vavoo&amp;function=showGenresTV&amp;siteUrl=kid&quot;,return)"/>
@@ -246,6 +254,8 @@
 
 					<include content="VStreamShortcutButton">
 						<param name="id" value="5305"/>
+						<param name="onleft" value="5304"/>
+						<param name="onright" value="5306"/>
 						<param name="icon" value="icons/search.png"/>
 						<param name="label" value="RECHERCHER"/>
 						<param name="onclick" value="ActivateWindow(Videos,&quot;plugin://plugin.video.vstream/?site=vavoo&amp;function=showSearch&amp;siteUrl=https%3A%2F%2Fvavoo.cc%2Flive%2Fcatalog%2Flive%2Fchannels.json&quot;,return)"/>
@@ -253,6 +263,8 @@
 
 					<include content="VStreamShortcutButton">
 						<param name="id" value="5306"/>
+						<param name="onleft" value="5305"/>
+						<param name="onright" value="5301"/>
 						<param name="icon" value="icons/folder.png"/>
 						<param name="label" value="CHAÎNES A-Z"/>
 						<param name="onclick" value="ActivateWindow(Videos,&quot;plugin://plugin.video.vstream/?site=vavoo&amp;function=showAlpha&amp;siteUrl=https%3A%2F%2Fvavoo.cc%2Flive%2Fcatalog%2Flive%2Fchannels.json&quot;,return)"/>

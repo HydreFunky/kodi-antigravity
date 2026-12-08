@@ -50,7 +50,7 @@
 				<param name="top" value="144"/>
 				<param name="title" value="DERNIERS AJOUTS — SÉRIES (PasteBin)"/>
 				<param name="content_path" value="plugin://plugin.video.vstream/?site=pastebin&amp;function=showMovies&amp;siteUrl=https%3A%2F%2Fpaste.lesalkodiques.com%2Fraw%2F%26numPage%3D1%26sMedia%3Dserie%26bNews%3DTrue%26pasteID%3D2"/>
-				<param name="onup" value="9000"/>
+				<param name="onup" value="9001"/>
 				<param name="ondown" value="5200"/>
 			</include>
 
@@ -61,7 +61,7 @@
 				<param name="title" value="NOUVEAUTÉS — SÉRIES"/>
 				<param name="content_path" value="plugin://plugin.video.vstream/?site=pastebin&amp;function=showMovies&amp;siteUrl=https%3A%2F%2Fpaste.lesalkodiques.com%2Fraw%2F%26numPage%3D1%26sMedia%3Dserie%26sYear%3D2026%26pasteID%3D2"/>
 				<param name="onup" value="5100"/>
-				<param name="ondown" value="5300"/>
+				<param name="ondown" value="5301"/>
 			</include>
 
 			<!-- BOTTOM BAR: PARCOURIR SÉRIES -->
@@ -89,10 +89,12 @@
 					<orientation>horizontal</orientation>
 					<itemgap>28</itemgap>
 					<onup>5200</onup>
-					<ondown>9000</ondown>
+					<ondown>9001</ondown>
 
 					<include content="VStreamShortcutButton">
 						<param name="id" value="5301"/>
+						<param name="onleft" value="5306"/>
+						<param name="onright" value="5302"/>
 						<param name="icon" value="icons/search.png"/>
 						<param name="label" value="RECHERCHER"/>
 						<param name="onclick" value="ActivateWindow(Videos,&quot;plugin://plugin.video.vstream/?site=pastebin&amp;function=showSearch&amp;siteUrl=https%3A%2F%2Fpaste.lesalkodiques.com%2Fraw%2F%26pasteID%3D2%26sMedia%3Dserie%26sSearch%3D&quot;,return)"/>
@@ -100,6 +102,8 @@
 
 					<include content="VStreamShortcutButton">
 						<param name="id" value="5302"/>
+						<param name="onleft" value="5301"/>
+						<param name="onright" value="5303"/>
 						<param name="icon" value="icons/tv.png"/>
 						<param name="label" value="GENRES"/>
 						<param name="onclick" value="ActivateWindow(Videos,&quot;plugin://plugin.video.vstream/?site=pastebin&amp;function=showGenres&amp;siteUrl=https%3A%2F%2Fpaste.lesalkodiques.com%2Fraw%2F%26numPage%3D1%26sMedia%3Dserie%26pasteID%3D2&quot;,return)"/>
@@ -107,6 +111,8 @@
 
 					<include content="VStreamShortcutButton">
 						<param name="id" value="5303"/>
+						<param name="onleft" value="5302"/>
+						<param name="onright" value="5304"/>
 						<param name="icon" value="icons/star.png"/>
 						<param name="label" value="LISTES"/>
 						<param name="onclick" value="ActivateWindow(Videos,&quot;plugin://plugin.video.vstream/?site=pastebin&amp;function=showGroupes&amp;siteUrl=https%3A%2F%2Fpaste.lesalkodiques.com%2Fraw%2F%26numPage%3D1%26sMedia%3Dserie%26pasteID%3D2&quot;,return)"/>
@@ -114,6 +120,8 @@
 
 					<include content="VStreamShortcutButton">
 						<param name="id" value="5304"/>
+						<param name="onleft" value="5303"/>
+						<param name="onright" value="5305"/>
 						<param name="icon" value="icons/sparkle.png"/>
 						<param name="label" value="DIFFUSEURS"/>
 						<param name="onclick" value="ActivateWindow(Videos,&quot;plugin://plugin.video.vstream/?site=pastebin&amp;function=showNetwork&amp;siteUrl=https%3A%2F%2Fpaste.lesalkodiques.com%2Fraw%2F%26numPage%3D1%26sMedia%3Dserie%26pasteID%3D2&quot;,return)"/>
@@ -121,6 +129,8 @@
 
 					<include content="VStreamShortcutButton">
 						<param name="id" value="5305"/>
+						<param name="onleft" value="5304"/>
+						<param name="onright" value="5306"/>
 						<param name="icon" value="icons/folder.png"/>
 						<param name="label" value="ANNÉES"/>
 						<param name="onclick" value="ActivateWindow(Videos,&quot;plugin://plugin.video.vstream/?site=pastebin&amp;function=showYears&amp;siteUrl=https%3A%2F%2Fpaste.lesalkodiques.com%2Fraw%2F%26numPage%3D1%26sMedia%3Dserie%26pasteID%3D2&quot;,return)"/>
@@ -128,6 +138,8 @@
 
 					<include content="VStreamShortcutButton">
 						<param name="id" value="5306"/>
+						<param name="onleft" value="5305"/>
+						<param name="onright" value="5301"/>
 						<param name="icon" value="icons/heart.png"/>
 						<param name="label" value="ALPHABÉTIQUE"/>
 						<param name="onclick" value="ActivateWindow(Videos,&quot;plugin://plugin.video.vstream/?site=pastebin&amp;function=alphaList&amp;siteUrl=https%3A%2F%2Fpaste.lesalkodiques.com%2Fraw%2F%26numPage%3D1%26sMedia%3Dserie%26pasteID%3D2&quot;,return)"/>

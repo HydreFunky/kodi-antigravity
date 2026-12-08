@@ -29,7 +29,7 @@
 				<height>852</height>
 				<viewtype label="Liste">list</viewtype>
 				<pagecontrol>60</pagecontrol>
-				<onup>9000</onup>
+				<onup>9001</onup>
 				<onright>60</onright>
 
 				<itemlayout width="1120" height="66">

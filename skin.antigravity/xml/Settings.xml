@@ -39,7 +39,7 @@
 				<width>1792</width>
 				<height>780</height>
 				<orientation>vertical</orientation>
-				<onup>9000</onup>
+				<onup>9001</onup>
 
 				<itemlayout width="452" height="210">
 					<control type="group">

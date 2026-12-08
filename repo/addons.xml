@@ -19,7 +19,7 @@
 		</assets>
 	</extension>
 </addon>
-<addon id="skin.antigravity" version="1.0.0" name="Antigravity" provider-name="Antigravity">
+<addon id="skin.antigravity" version="1.0.1" name="Antigravity" provider-name="HydreFunky">
 	<requires>
 		<import addon="xbmc.gui" version="5.17.0"/>
 	</requires>

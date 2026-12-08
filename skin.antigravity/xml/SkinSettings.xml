@@ -38,7 +38,7 @@
 				<height>760</height>
 				<orientation>vertical</orientation>
 				<itemgap>14</itemgap>
-				<onup>9000</onup>
+				<onup>9001</onup>
 
 				<!-- Option 1: Custom URL for Carousel 1 -->
 				<control type="button" id="9201">

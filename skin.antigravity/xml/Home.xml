@@ -116,10 +116,10 @@
 					<movement>5</movement>
 					<preloaditems>2</preloaditems>
 					<scrolltime tween="cubic" easing="out">220</scrolltime>
-					<onup>9000</onup>
+					<onup>9001</onup>
 					<ondown condition="Integer.IsGreater(Container(5200).NumItems,0)">5200</ondown>
 					<ondown condition="Integer.IsGreater(Container(5201).NumItems,0)">5201</ondown>
-					<ondown>5300</ondown>
+					<ondown>5301</ondown>
 					<visible>Integer.IsGreater(Container(5100).NumItems,0) | Container(5100).IsUpdating</visible>
 
 					<itemlayout width="274" height="412">
@@ -236,10 +236,10 @@
 					<movement>5</movement>
 					<preloaditems>2</preloaditems>
 					<scrolltime tween="cubic" easing="out">220</scrolltime>
-					<onup>9000</onup>
+					<onup>9001</onup>
 					<ondown condition="Integer.IsGreater(Container(5200).NumItems,0)">5200</ondown>
 					<ondown condition="Integer.IsGreater(Container(5201).NumItems,0)">5201</ondown>
-					<ondown>5300</ondown>
+					<ondown>5301</ondown>
 					<visible>Integer.IsEqual(Container(5100).NumItems,0) + !Container(5100).IsUpdating + Integer.IsGreater(Container(5101).NumItems,0)</visible>
 
 					<itemlayout width="274" height="412">
@@ -403,8 +403,8 @@
 					<scrolltime tween="cubic" easing="out">220</scrolltime>
 					<onup condition="Integer.IsGreater(Container(5100).NumItems,0)">5100</onup>
 					<onup condition="Integer.IsGreater(Container(5101).NumItems,0)">5101</onup>
-					<onup>9000</onup>
-					<ondown>5300</ondown>
+					<onup>9001</onup>
+					<ondown>5301</ondown>
 					<visible>Integer.IsGreater(Container(5200).NumItems,0) | Container(5200).IsUpdating</visible>
 
 					<itemlayout width="349" height="220">
@@ -551,8 +551,8 @@
 					<scrolltime tween="cubic" easing="out">220</scrolltime>
 					<onup condition="Integer.IsGreater(Container(5100).NumItems,0)">5100</onup>
 					<onup condition="Integer.IsGreater(Container(5101).NumItems,0)">5101</onup>
-					<onup>9000</onup>
-					<ondown>5300</ondown>
+					<onup>9001</onup>
+					<ondown>5301</ondown>
 					<visible>Integer.IsEqual(Container(5200).NumItems,0) + !Container(5200).IsUpdating + Integer.IsGreater(Container(5201).NumItems,0)</visible>
 
 					<itemlayout width="349" height="220">
@@ -744,11 +744,13 @@
 					<onup condition="Integer.IsGreater(Container(5201).NumItems,0)">5201</onup>
 					<onup condition="Integer.IsGreater(Container(5100).NumItems,0)">5100</onup>
 					<onup condition="Integer.IsGreater(Container(5101).NumItems,0)">5101</onup>
-					<onup>9000</onup>
-					<ondown>9000</ondown>
+					<onup>9001</onup>
+					<ondown>9001</ondown>
 
 					<include content="VStreamShortcutButton">
 						<param name="id" value="5301"/>
+						<param name="onleft" value="5306"/>
+						<param name="onright" value="5302"/>
 						<param name="icon" value="icons/sparkle.png"/>
 						<param name="label" value="NOUVEAUTÉS"/>
 						<param name="onclick" value="ActivateWindow(Videos,&quot;plugin://plugin.video.vstream/?site=pastebin&amp;function=showMovies&amp;siteUrl=https%3A%2F%2Fpaste.lesalkodiques.com%2Fraw%2F%26numPage%3D1%26sMedia%3Dfilm%26bNews%3DTrue%26pasteID%3D1&quot;,return)"/>
@@ -756,6 +758,8 @@
 
 					<include content="VStreamShortcutButton">
 						<param name="id" value="5302"/>
+						<param name="onleft" value="5301"/>
+						<param name="onright" value="5303"/>
 						<param name="icon" value="icons/film.png"/>
 						<param name="label" value="FILMS"/>
 						<param name="onclick" value="ActivateWindow(1111)"/>
@@ -763,6 +767,8 @@
 
 					<include content="VStreamShortcutButton">
 						<param name="id" value="5303"/>
+						<param name="onleft" value="5302"/>
+						<param name="onright" value="5304"/>
 						<param name="icon" value="icons/tv.png"/>
 						<param name="label" value="SÉRIES"/>
 						<param name="onclick" value="ActivateWindow(1112)"/>
@@ -770,6 +776,8 @@
 
 					<include content="VStreamShortcutButton">
 						<param name="id" value="5304"/>
+						<param name="onleft" value="5303"/>
+						<param name="onright" value="5305"/>
 						<param name="icon" value="icons/star.png"/>
 						<param name="label" value="DESSINS ANIMÉS"/>
 						<param name="onclick" value="ActivateWindow(1113)"/>
@@ -777,6 +785,8 @@
 
 					<include content="VStreamShortcutButton">
 						<param name="id" value="5305"/>
+						<param name="onleft" value="5304"/>
+						<param name="onright" value="5306"/>
 						<param name="icon" value="icons/search.png"/>
 						<param name="label" value="RECHERCHE"/>
 						<param name="onclick" value="ActivateWindow(Videos,&quot;plugin://plugin.video.vstream/?site=pastebin&amp;function=showMenuSearch&quot;,return)"/>
@@ -784,6 +794,8 @@
 
 					<include content="VStreamShortcutButton">
 						<param name="id" value="5306"/>
+						<param name="onleft" value="5305"/>
+						<param name="onright" value="5301"/>
 						<param name="icon" value="icons/heart.png"/>
 						<param name="label" value="MES FAVORIS"/>
 						<param name="onclick" value="ActivateWindow(Videos,&quot;plugin://plugin.video.vstream/?site=cFav&amp;function=getBookmarks&quot;,return)"/>
