@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window>
+	<defaultcontrol always="true">3</defaultcontrol>
+	<controls>
+		<include>DialogDimmer</include>
+
+		<!-- Square Centered Selection Dialog (vStream Hosters & Lists) -->
+		<control type="group">
+			<centerleft>50%</centerleft>
+			<centertop>50%</centertop>
+			<width>960</width>
+			<height>760</height>
+			<include>DialogOpenCloseAnim</include>
+
+			<!-- Dialog Surface -->
+			<control type="image">
+				<left>0</left>
+				<top>0</top>
+				<width>960</width>
+				<height>760</height>
+				<texture colordiffuse="BackgroundPrimary">white.png</texture>
+			</control>
+			<control type="image">
+				<left>0</left>
+				<top>0</top>
+				<width>960</width>
+				<height>760</height>
+				<texture border="2">border_card.png</texture>
+			</control>
+
+			<!-- Top Header Bar -->
+			<control type="image">
+				<left>0</left>
+				<top>0</top>
+				<width>960</width>
+				<height>66</height>
+				<texture colordiffuse="TopBarBg">white.png</texture>
+			</control>
+			<control type="image">
+				<left>0</left>
+				<top>0</top>
+				<width>960</width>
+				<height>3</height>
+				<texture colordiffuse="AccentCyan">white.png</texture>
+			</control>
+			<control type="image">
+				<left>0</left>
+				<top>66</top>
+				<width>960</width>
+				<height>1</height>
+				<texture colordiffuse="BorderSubtle">white.png</texture>
+			</control>
+
+			<!-- Dialog Title (ID 1) -->
+			<control type="label" id="1">
+				<left>28</left>
+				<top>0</top>
+				<width>904</width>
+				<height>66</height>
+				<font>font18_bold</font>
+				<textcolor>TextPrimary</textcolor>
+			</control>
+
+			<!-- Standard List (ID 3) -->
+			<control type="list" id="3">
+				<left>28</left>
+				<top>84</top>
+				<width>888</width>
+				<height>576</height>
+				<pagecontrol>61</pagecontrol>
+				<onleft>9000</onleft>
+				<onright>61</onright>
+				<onup>3</onup>
+				<ondown>3</ondown>
+
+				<itemlayout width="888" height="58">
+					<control type="image">
+						<left>0</left>
+						<top>0</top>
+						<width>888</width>
+						<height>52</height>
+						<texture colordiffuse="CardBg">white.png</texture>
+					</control>
+					<control type="image">
+						<left>0</left>
+						<top>0</top>
+						<width>888</width>
+						<height>52</height>
+						<texture border="2">border_card.png</texture>
+					</control>
+					<control type="label">
+						<left>20</left>
+						<top>0</top>
+						<width>848</width>
+						<height>52</height>
+						<font>font14</font>
+						<textcolor>TextPrimary</textcolor>
+						<selectedcolor>AccentCyan</selectedcolor>
+						<label>$INFO[ListItem.Label]</label>
+					</control>
+				</itemlayout>
+
+				<focusedlayout width="888" height="58">
+					<control type="image">
+						<left>0</left>
+						<top>0</top>
+						<width>888</width>
+						<height>52</height>
+						<texture colordiffuse="CardBgFocus">white.png</texture>
+					</control>
+					<control type="image">
+						<left>0</left>
+						<top>0</top>
+						<width>4</width>
+						<height>52</height>
+						<texture colordiffuse="AccentCyan">white.png</texture>
+					</control>
+					<control type="image">
+						<left>0</left>
+						<top>0</top>
+						<width>888</width>
+						<height>52</height>
+						<texture border="2">border_focus_1px.png</texture>
+					</control>
+					<control type="label">
+						<left>20</left>
+						<top>0</top>
+						<width>848</width>
+						<height>52</height>
+						<font>font14_bold</font>
+						<textcolor>AccentCyan</textcolor>
+						<scroll>true</scroll>
+						<label>$INFO[ListItem.Label]</label>
+					</control>
+				</focusedlayout>
+			</control>
+
+			<!-- Detailed List with Icons (ID 6, used by addons / vStream sources) -->
+			<control type="list" id="6">
+				<left>28</left>
+				<top>84</top>
+				<width>888</width>
+				<height>576</height>
+				<pagecontrol>61</pagecontrol>
+				<onleft>9000</onleft>
+				<onright>61</onright>
+				<onup>6</onup>
+				<ondown>6</ondown>
+
+				<itemlayout width="888" height="72">
+					<control type="image">
+						<left>0</left>
+						<top>0</top>
+						<width>888</width>
+						<height>66</height>
+						<texture colordiffuse="CardBg">white.png</texture>
+					</control>
+					<control type="image">
+						<left>0</left>
+						<top>0</top>
+						<width>888</width>
+						<height>66</height>
+						<texture border="2">border_card.png</texture>
+					</control>
+					<control type="image">
+						<left>12</left>
+						<top>11</top>
+						<width>44</width>
+						<height>44</height>
+						<texture background="true">$INFO[ListItem.Icon]</texture>
+						<aspectratio>keep</aspectratio>
+					</control>
+					<control type="label">
+						<left>72</left>
+						<top>8</top>
+						<width>796</width>
+						<height>26</height>
+						<font>font14_bold</font>
+						<textcolor>TextPrimary</textcolor>
+						<label>$INFO[ListItem.Label]</label>
+					</control>
+					<control type="label">
+						<left>72</left>
+						<top>36</top>
+						<width>796</width>
+						<height>22</height>
+						<font>font12</font>
+						<textcolor>TextSecondary</textcolor>
+						<label>$INFO[ListItem.Label2]</label>
+					</control>
+				</itemlayout>
+
+				<focusedlayout width="888" height="72">
+					<control type="image">
+						<left>0</left>
+						<top>0</top>
+						<width>888</width>
+						<height>66</height>
+						<texture colordiffuse="CardBgFocus">white.png</texture>
+					</control>
+					<control type="image">
+						<left>0</left>
+						<top>0</top>
+						<width>4</width>
+						<height>66</height>
+						<texture colordiffuse="AccentCyan">white.png</texture>
+					</control>
+					<control type="image">
+						<left>0</left>
+						<top>0</top>
+						<width>888</width>
+						<height>66</height>
+						<texture border="2">border_focus_1px.png</texture>
+					</control>
+					<control type="image">
+						<left>12</left>
+						<top>11</top>
+						<width>44</width>
+						<height>44</height>
+						<texture background="true">$INFO[ListItem.Icon]</texture>
+						<aspectratio>keep</aspectratio>
+					</control>
+					<control type="label">
+						<left>72</left>
+						<top>8</top>
+						<width>796</width>
+						<height>26</height>
+						<font>font14_bold</font>
+						<textcolor>AccentCyan</textcolor>
+						<scroll>true</scroll>
+						<label>$INFO[ListItem.Label]</label>
+					</control>
+					<control type="label">
+						<left>72</left>
+						<top>36</top>
+						<width>796</width>
+						<height>22</height>
+						<font>font12</font>
+						<textcolor>TextPrimary</textcolor>
+						<label>$INFO[ListItem.Label2]</label>
+					</control>
+				</focusedlayout>
+			</control>
+
+			<control type="scrollbar" id="61">
+				<right>16</right>
+				<top>84</top>
+				<width>6</width>
+				<height>576</height>
+				<onleft>3</onleft>
+				<onright>9000</onright>
+			</control>
+
+			<!-- Bottom Action Buttons -->
+			<control type="grouplist" id="9000">
+				<left>28</left>
+				<bottom>20</bottom>
+				<width>904</width>
+				<height>52</height>
+				<orientation>horizontal</orientation>
+				<align>right</align>
+				<itemgap>16</itemgap>
+				<onup>3</onup>
+
+				<control type="button" id="5">
+					<width>200</width>
+					<height>52</height>
+					<font>font14_bold</font>
+					<align>center</align>
+					<textoffsetx>0</textoffsetx>
+					<texturefocus colordiffuse="AccentCyan">white.png</texturefocus>
+					<texturenofocus colordiffuse="CardBg">white.png</texturenofocus>
+					<focusedcolor>Black</focusedcolor>
+					<textcolor>TextPrimary</textcolor>
+				</control>
+				<control type="button" id="7">
+					<width>200</width>
+					<height>52</height>
+					<font>font14_bold</font>
+					<align>center</align>
+					<textoffsetx>0</textoffsetx>
+					<label>$LOCALIZE[222]</label>
+					<texturefocus colordiffuse="AccentCyan">white.png</texturefocus>
+					<texturenofocus colordiffuse="CardBg">white.png</texturenofocus>
+					<focusedcolor>Black</focusedcolor>
+					<textcolor>TextPrimary</textcolor>
+				</control>
+			</control>
+		</control>
+	</controls>
+</window>

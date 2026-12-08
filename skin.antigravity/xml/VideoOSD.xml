@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window>
+	<defaultcontrol always="true">602</defaultcontrol>
+	<controls>
+		<!-- Bottom Square Matte Charcoal OSD Container -->
+		<control type="group">
+			<left>0</left>
+			<bottom>0</bottom>
+			<width>1920</width>
+			<height>190</height>
+			<animation effect="slide" start="0,190" end="0,0" time="180" tween="cubic" easing="out">WindowOpen</animation>
+			<animation effect="slide" start="0,0" end="0,190" time="150" tween="cubic" easing="in">WindowClose</animation>
+
+			<!-- Solid Matte Dark Background + Top 1px Border -->
+			<control type="image">
+				<left>0</left>
+				<top>0</top>
+				<width>1920</width>
+				<height>190</height>
+				<texture colordiffuse="OverlayDark">white.png</texture>
+			</control>
+			<control type="image">
+				<left>0</left>
+				<top>0</top>
+				<width>1920</width>
+				<height>1</height>
+				<texture colordiffuse="BorderSubtle">white.png</texture>
+			</control>
+
+			<!-- Title & Technical Metadata Row -->
+			<control type="label">
+				<left>64</left>
+				<top>18</top>
+				<width>1280</width>
+				<height>34</height>
+				<font>font20_bold</font>
+				<textcolor>TextPrimary</textcolor>
+				<label>[UPPERCASE]$INFO[VideoPlayer.Title][/UPPERCASE]</label>
+			</control>
+			<control type="label">
+				<right>64</right>
+				<top>18</top>
+				<width>480</width>
+				<height>34</height>
+				<font>font14</font>
+				<textcolor>TextSecondary</textcolor>
+				<align>right</align>
+				<label>[COLOR TextPrimary]$INFO[Player.Time][/COLOR]  /  $INFO[Player.Duration]  •  $INFO[System.Time]</label>
+			</control>
+
+			<!-- Square 6px Electric Cyan Progress Bar -->
+			<control type="progress">
+				<left>64</left>
+				<top>66</top>
+				<width>1792</width>
+				<height>6</height>
+				<info>Player.Progress</info>
+			</control>
+
+			<!-- Playback & Stream Controls Row -->
+			<control type="grouplist" id="600">
+				<left>64</left>
+				<top>96</top>
+				<width>1792</width>
+				<height>60</height>
+				<orientation>horizontal</orientation>
+				<itemgap>16</itemgap>
+
+				<!-- Rewind -->
+				<control type="button" id="601">
+					<width>140</width>
+					<height>54</height>
+					<font>font13</font>
+					<align>center</align>
+					<textoffsetx>0</textoffsetx>
+					<label>« RECULER</label>
+					<texturefocus colordiffuse="AccentCyan">white.png</texturefocus>
+					<texturenofocus colordiffuse="CardBg">white.png</texturenofocus>
+					<focusedcolor>Black</focusedcolor>
+					<textcolor>TextPrimary</textcolor>
+					<onclick>PlayerControl(Rewind)</onclick>
+				</control>
+
+				<!-- Play / Pause -->
+				<control type="togglebutton" id="602">
+					<width>160</width>
+					<height>54</height>
+					<font>font14_bold</font>
+					<align>center</align>
+					<textoffsetx>0</textoffsetx>
+					<label>PAUSE</label>
+					<altlabel>LECTURE</altlabel>
+					<usealttexture>Player.Paused | Player.Forwarding | Player.Rewinding</usealttexture>
+					<texturefocus colordiffuse="AccentCyan">white.png</texturefocus>
+					<texturenofocus colordiffuse="CardBg">white.png</texturenofocus>
+					<alttexturefocus colordiffuse="AccentCyan">white.png</alttexturefocus>
+					<alttexturenofocus colordiffuse="CardBg">white.png</alttexturenofocus>
+					<focusedcolor>Black</focusedcolor>
+					<textcolor>TextPrimary</textcolor>
+					<onclick>PlayerControl(Play)</onclick>
+				</control>
+
+				<!-- Stop -->
+				<control type="button" id="603">
+					<width>120</width>
+					<height>54</height>
+					<font>font13</font>
+					<align>center</align>
+					<textoffsetx>0</textoffsetx>
+					<label>STOP</label>
+					<texturefocus colordiffuse="DangerRed">white.png</texturefocus>
+					<texturenofocus colordiffuse="CardBg">white.png</texturenofocus>
+					<focusedcolor>White</focusedcolor>
+					<textcolor>TextPrimary</textcolor>
+					<onclick>PlayerControl(Stop)</onclick>
+				</control>
+
+				<!-- Fast Forward -->
+				<control type="button" id="604">
+					<width>140</width>
+					<height>54</height>
+					<font>font13</font>
+					<align>center</align>
+					<textoffsetx>0</textoffsetx>
+					<label>AVANCER »</label>
+					<texturefocus colordiffuse="AccentCyan">white.png</texturefocus>
+					<texturenofocus colordiffuse="CardBg">white.png</texturenofocus>
+					<focusedcolor>Black</focusedcolor>
+					<textcolor>TextPrimary</textcolor>
+					<onclick>PlayerControl(Forward)</onclick>
+				</control>
+
+				<!-- Subtitles -->
+				<control type="button" id="605">
+					<width>180</width>
+					<height>54</height>
+					<font>font13</font>
+					<align>center</align>
+					<textoffsetx>0</textoffsetx>
+					<label>SOUS-TITRES</label>
+					<texturefocus colordiffuse="AccentCyan">white.png</texturefocus>
+					<texturenofocus colordiffuse="CardBg">white.png</texturenofocus>
+					<focusedcolor>Black</focusedcolor>
+					<textcolor>TextPrimary</textcolor>
+					<onclick>ActivateWindow(OSDSubtitleSettings)</onclick>
+				</control>
+
+				<!-- Audio -->
+				<control type="button" id="606">
+					<width>160</width>
+					<height>54</height>
+					<font>font13</font>
+					<align>center</align>
+					<textoffsetx>0</textoffsetx>
+					<label>AUDIO</label>
+					<texturefocus colordiffuse="AccentCyan">white.png</texturefocus>
+					<texturenofocus colordiffuse="CardBg">white.png</texturenofocus>
+					<focusedcolor>Black</focusedcolor>
+					<textcolor>TextPrimary</textcolor>
+					<onclick>ActivateWindow(OSDAudioSettings)</onclick>
+				</control>
+
+				<!-- Video Settings -->
+				<control type="button" id="607">
+					<width>180</width>
+					<height>54</height>
+					<font>font13</font>
+					<align>center</align>
+					<textoffsetx>0</textoffsetx>
+					<label>VIDÉO</label>
+					<texturefocus colordiffuse="AccentCyan">white.png</texturefocus>
+					<texturenofocus colordiffuse="CardBg">white.png</texturenofocus>
+					<focusedcolor>Black</focusedcolor>
+					<textcolor>TextPrimary</textcolor>
+					<onclick>ActivateWindow(OSDVideoSettings)</onclick>
+				</control>
+			</control>
+		</control>
+	</controls>
+</window>

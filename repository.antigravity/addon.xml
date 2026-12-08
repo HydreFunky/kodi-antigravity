@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="repository.antigravity" name="Antigravity Repository" version="1.0.0" provider-name="HydreFunky">
+	<extension point="xbmc.addon.repository" name="Antigravity Repository">
+		<dir>
+			<info compressed="false">https://raw.githubusercontent.com/HydreFunky/kodi-antigravity/main/repo/addons.xml</info>
+			<checksum>https://raw.githubusercontent.com/HydreFunky/kodi-antigravity/main/repo/addons.xml.md5</checksum>
+			<datadir zip="true">https://raw.githubusercontent.com/HydreFunky/kodi-antigravity/main/repo/</datadir>
+		</dir>
+	</extension>
+	<extension point="xbmc.addon.metadata">
+		<summary lang="fr_FR">Dépôt officiel du skin Kodi Antigravity (vStream / PasteBin).</summary>
+		<summary lang="en_GB">Official repository for the Antigravity Kodi skin.</summary>
+		<description lang="fr_FR">Installez et recevez automatiquement les mises à jour du thème Antigravity (Matte Charcoal / Horizontal Strip).</description>
+		<description lang="en_GB">Install and automatically receive updates for the Antigravity Kodi skin.</description>
+		<platform>all</platform>
+		<assets>
+			<icon>icon.png</icon>
+		</assets>
+	</extension>
+</addon>

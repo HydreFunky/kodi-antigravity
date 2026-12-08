@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<includes>
+	<default type="image">
+		<left>0</left>
+		<top>0</top>
+		<texture/>
+	</default>
+	<default type="label">
+		<font>font14</font>
+		<textcolor>TextPrimary</textcolor>
+		<disabledcolor>TextMuted</disabledcolor>
+		<selectedcolor>AccentCyan</selectedcolor>
+		<align>left</align>
+		<aligny>center</aligny>
+	</default>
+	<default type="textbox">
+		<font>font14</font>
+		<textcolor>TextPrimary</textcolor>
+		<align>left</align>
+		<autoscroll delay="4000" time="2500" repeat="6000">true</autoscroll>
+	</default>
+	<default type="button">
+		<font>font14</font>
+		<textcolor>TextPrimary</textcolor>
+		<focusedcolor>TextPrimary</focusedcolor>
+		<disabledcolor>TextMuted</disabledcolor>
+		<selectedcolor>AccentCyan</selectedcolor>
+		<align>left</align>
+		<aligny>center</aligny>
+		<textoffsetx>20</textoffsetx>
+		<texturefocus colordiffuse="CardBgFocus">white.png</texturefocus>
+		<texturenofocus colordiffuse="CardBg">white.png</texturenofocus>
+	</default>
+	<default type="togglebutton">
+		<font>font14</font>
+		<textcolor>TextPrimary</textcolor>
+		<focusedcolor>TextPrimary</focusedcolor>
+		<disabledcolor>TextMuted</disabledcolor>
+		<align>left</align>
+		<aligny>center</aligny>
+		<textoffsetx>20</textoffsetx>
+		<texturefocus colordiffuse="CardBgFocus">white.png</texturefocus>
+		<texturenofocus colordiffuse="CardBg">white.png</texturenofocus>
+	</default>
+	<default type="radiobutton">
+		<font>font14</font>
+		<textcolor>TextPrimary</textcolor>
+		<focusedcolor>TextPrimary</focusedcolor>
+		<disabledcolor>TextMuted</disabledcolor>
+		<selectedcolor>AccentCyan</selectedcolor>
+		<align>left</align>
+		<aligny>center</aligny>
+		<textoffsetx>20</textoffsetx>
+		<radiowidth>28</radiowidth>
+		<radioheight>28</radioheight>
+		<radioposx>0</radioposx>
+		<texturefocus colordiffuse="CardBgFocus">white.png</texturefocus>
+		<texturenofocus colordiffuse="CardBg">white.png</texturenofocus>
+		<textureradioonfocus colordiffuse="AccentCyan">icons/radio_on.png</textureradioonfocus>
+		<textureradioonnofocus colordiffuse="AccentCyan">icons/radio_on.png</textureradioonnofocus>
+		<textureradioofffocus colordiffuse="TextSecondary">icons/radio_off.png</textureradioofffocus>
+		<textureradiooffnofocus colordiffuse="BorderSubtle">icons/radio_off.png</textureradiooffnofocus>
+	</default>
+	<default type="spincontrolex">
+		<font>font14</font>
+		<textcolor>TextPrimary</textcolor>
+		<focusedcolor>TextPrimary</focusedcolor>
+		<disabledcolor>TextMuted</disabledcolor>
+		<align>left</align>
+		<aligny>center</aligny>
+		<textoffsetx>20</textoffsetx>
+		<texturefocus colordiffuse="CardBgFocus">white.png</texturefocus>
+		<texturenofocus colordiffuse="CardBg">white.png</texturenofocus>
+		<textureup colordiffuse="TextSecondary">white.png</textureup>
+		<texturedown colordiffuse="TextSecondary">white.png</texturedown>
+		<textureupfocus colordiffuse="AccentCyan">white.png</textureupfocus>
+		<texturedownfocus colordiffuse="AccentCyan">white.png</texturedownfocus>
+	</default>
+	<default type="edit">
+		<font>font14</font>
+		<textcolor>TextPrimary</textcolor>
+		<focusedcolor>TextPrimary</focusedcolor>
+		<disabledcolor>TextMuted</disabledcolor>
+		<hinttext/>
+		<align>left</align>
+		<aligny>center</aligny>
+		<textoffsetx>20</textoffsetx>
+		<texturefocus colordiffuse="CardBgFocus">white.png</texturefocus>
+		<texturenofocus colordiffuse="CardBg">white.png</texturenofocus>
+	</default>
+	<default type="scrollbar">
+		<width>6</width>
+		<texturesliderbackground colordiffuse="BorderSubtle">white.png</texturesliderbackground>
+		<texturesliderbar colordiffuse="TextMuted">white.png</texturesliderbar>
+		<texturesliderbarfocus colordiffuse="AccentCyan">white.png</texturesliderbarfocus>
+		<textureslidernib/>
+		<textureslidernibfocus/>
+		<orientation>vertical</orientation>
+		<showonepage>false</showonepage>
+	</default>
+	<default type="progress">
+		<texturebg colordiffuse="ProgressTrack">white.png</texturebg>
+		<lefttexture/>
+		<midtexture colordiffuse="AccentCyan">white.png</midtexture>
+		<righttexture/>
+		<overlaytexture/>
+	</default>
+	<default type="slider">
+		<texturesliderbar colordiffuse="ProgressTrack">white.png</texturesliderbar>
+		<textureslidernib colordiffuse="TextPrimary">white.png</textureslidernib>
+		<textureslidernibfocus colordiffuse="AccentCyan">white.png</textureslidernibfocus>
+	</default>
+</includes>

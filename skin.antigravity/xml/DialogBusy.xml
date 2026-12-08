@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window>
+	<controls>
+		<control type="group">
+			<centerleft>50%</centerleft>
+			<centertop>50%</centertop>
+			<width>380</width>
+			<height>120</height>
+			<animation effect="fade" start="0" end="100" delay="250" time="150">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="100">WindowClose</animation>
+
+			<!-- Matte Square Card -->
+			<control type="image">
+				<left>0</left>
+				<top>0</top>
+				<width>380</width>
+				<height>120</height>
+				<texture colordiffuse="TopBarBg">white.png</texture>
+			</control>
+			<control type="image">
+				<left>0</left>
+				<top>0</top>
+				<width>380</width>
+				<height>120</height>
+				<texture border="2">border_card.png</texture>
+			</control>
+			<!-- Top 3px Electric Cyan Accent Strip -->
+			<control type="image">
+				<left>0</left>
+				<top>0</top>
+				<width>380</width>
+				<height>3</height>
+				<texture colordiffuse="AccentCyan">white.png</texture>
+			</control>
+
+			<!-- Rotating Square Minimalist Spinner -->
+			<control type="image">
+				<left>34</left>
+				<top>40</top>
+				<width>40</width>
+				<height>40</height>
+				<texture colordiffuse="AccentCyan">icons/spinner.png</texture>
+				<animation effect="rotate" center="auto" start="0" end="-360" time="900" loop="true" condition="true">Conditional</animation>
+			</control>
+
+			<control type="label">
+				<left>92</left>
+				<top>32</top>
+				<width>264</width>
+				<height>30</height>
+				<font>font16_bold</font>
+				<textcolor>TextPrimary</textcolor>
+				<label>CHARGEMENT...</label>
+			</control>
+			<control type="label">
+				<left>92</left>
+				<top>64</top>
+				<width>264</width>
+				<height>24</height>
+				<font>font12</font>
+				<textcolor>TextSecondary</textcolor>
+				<label>Connexion au flux en cours</label>
+			</control>
+		</control>
+	</controls>
+</window>

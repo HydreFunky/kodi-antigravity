@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window>
+	<defaultcontrol always="true">3</defaultcontrol>
+	<controls>
+		<include>GlobalBackground</include>
+
+		<control type="group">
+			<include>WindowOpenCloseAnim</include>
+
+			<include content="TopNavigationBar">
+				<param name="active_tab" value="settings"/>
+			</include>
+
+			<!-- Heading (ID 2) -->
+			<control type="label" id="2">
+				<left>64</left>
+				<top>96</top>
+				<width>1200</width>
+				<height>38</height>
+				<font>font20_bold</font>
+				<textcolor>TextPrimary</textcolor>
+			</control>
+
+			<!-- Left Category Menu (ID 3) -->
+			<control type="grouplist" id="3">
+				<left>64</left>
+				<top>154</top>
+				<width>380</width>
+				<height>780</height>
+				<itemgap>8</itemgap>
+				<onup>9000</onup>
+				<onright>5</onright>
+			</control>
+
+			<!-- Right Settings List (ID 5) -->
+			<control type="grouplist" id="5">
+				<left>476</left>
+				<top>154</top>
+				<width>1356</width>
+				<height>710</height>
+				<itemgap>8</itemgap>
+				<pagecontrol>60</pagecontrol>
+				<onleft>3</onleft>
+				<onright>60</onright>
+				<onup>9000</onup>
+			</control>
+
+			<control type="scrollbar" id="60">
+				<left>1846</left>
+				<top>154</top>
+				<width>6</width>
+				<height>710</height>
+				<onleft>5</onleft>
+			</control>
+
+			<!-- Help / Description Box (ID 6) -->
+			<control type="image">
+				<left>476</left>
+				<top>882</top>
+				<width>1380</width>
+				<height>124</height>
+				<texture colordiffuse="CardBg">white.png</texture>
+			</control>
+			<control type="image">
+				<left>476</left>
+				<top>882</top>
+				<width>1380</width>
+				<height>124</height>
+				<texture border="2">border_card.png</texture>
+			</control>
+			<control type="textbox" id="6">
+				<left>500</left>
+				<top>896</top>
+				<width>1332</width>
+				<height>96</height>
+				<font>font13</font>
+				<textcolor>TextSecondary</textcolor>
+			</control>
+
+			<!-- Settings Level Button (ID 20) -->
+			<control type="button" id="20">
+				<left>64</left>
+				<top>948</top>
+				<width>380</width>
+				<height>58</height>
+				<font>font14_bold</font>
+				<align>center</align>
+				<textoffsetx>0</textoffsetx>
+				<textcolor>AccentCyan</textcolor>
+				<focusedcolor>Black</focusedcolor>
+				<texturefocus colordiffuse="AccentCyan">white.png</texturefocus>
+				<texturenofocus colordiffuse="CardBg">white.png</texturenofocus>
+			</control>
+
+			<!-- Required Control Templates for Kodi SettingsCategory -->
+			<control type="button" id="7">
+				<width>1356</width>
+				<height>58</height>
+				<font>font14</font>
+				<textcolor>TextPrimary</textcolor>
+				<focusedcolor>Black</focusedcolor>
+				<texturefocus colordiffuse="AccentCyan">white.png</texturefocus>
+				<texturenofocus colordiffuse="CardBg">white.png</texturenofocus>
+			</control>
+			<control type="radiobutton" id="8">
+				<width>1356</width>
+				<height>58</height>
+				<font>font14</font>
+				<radioposx>1306</radioposx>
+				<textcolor>TextPrimary</textcolor>
+				<focusedcolor>Black</focusedcolor>
+				<texturefocus colordiffuse="AccentCyan">white.png</texturefocus>
+				<texturenofocus colordiffuse="CardBg">white.png</texturenofocus>
+			</control>
+			<control type="spincontrolex" id="9">
+				<width>1356</width>
+				<height>58</height>
+				<font>font14</font>
+				<textcolor>TextPrimary</textcolor>
+				<focusedcolor>Black</focusedcolor>
+				<texturefocus colordiffuse="AccentCyan">white.png</texturefocus>
+				<texturenofocus colordiffuse="CardBg">white.png</texturenofocus>
+			</control>
+			<control type="button" id="10">
+				<width>380</width>
+				<height>58</height>
+				<font>font14_bold</font>
+				<textcolor>TextSecondary</textcolor>
+				<focusedcolor>Black</focusedcolor>
+				<texturefocus colordiffuse="AccentCyan">white.png</texturefocus>
+				<texturenofocus colordiffuse="CardBg">white.png</texturenofocus>
+			</control>
+			<control type="image" id="11">
+				<width>1356</width>
+				<height>2</height>
+				<texture colordiffuse="BorderSubtle">white.png</texture>
+			</control>
+			<control type="edit" id="12">
+				<width>1356</width>
+				<height>58</height>
+				<font>font14</font>
+				<textcolor>TextPrimary</textcolor>
+				<focusedcolor>Black</focusedcolor>
+				<texturefocus colordiffuse="AccentCyan">white.png</texturefocus>
+				<texturenofocus colordiffuse="CardBg">white.png</texturenofocus>
+			</control>
+			<control type="sliderex" id="13">
+				<width>1356</width>
+				<height>58</height>
+				<font>font14</font>
+				<textcolor>TextPrimary</textcolor>
+				<focusedcolor>Black</focusedcolor>
+				<texturefocus colordiffuse="AccentCyan">white.png</texturefocus>
+				<texturenofocus colordiffuse="CardBg">white.png</texturenofocus>
+			</control>
+			<control type="label" id="14">
+				<width>1356</width>
+				<height>40</height>
+				<font>font14_bold</font>
+				<textcolor>AccentCyan</textcolor>
+			</control>
+
+			<include>TechnicalFooter</include>
+		</control>
+	</controls>
+</window>

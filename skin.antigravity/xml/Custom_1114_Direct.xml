@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window type="window" id="1114">
+	<defaultcontrol always="true">5100</defaultcontrol>
+	<controls>
+		<include>GlobalBackground</include>
+
+		<control type="group">
+			<include>WindowOpenCloseAnim</include>
+
+			<!-- Top Navigation Bar (DIRECT active) -->
+			<include content="TopNavigationBar">
+				<param name="active_tab" value="livetv"/>
+			</include>
+
+			<!-- Dynamic Channel & EPG Banner (Top: 82px, Height: 48px) -->
+			<control type="group">
+				<left>64</left>
+				<top>82</top>
+				<width>1792</width>
+				<height>48</height>
+				<control type="image">
+					<left>0</left>
+					<top>0</top>
+					<width>1792</width>
+					<height>48</height>
+					<texture colordiffuse="CardBg">white.png</texture>
+				</control>
+				<control type="image">
+					<left>0</left>
+					<top>0</top>
+					<width>1792</width>
+					<height>48</height>
+					<texture border="2">border_card.png</texture>
+				</control>
+				<control type="label">
+					<left>22</left>
+					<top>0</top>
+					<width>1748</width>
+					<height>48</height>
+					<font>font14</font>
+					<textcolor>TextSecondary</textcolor>
+					<scroll>true</scroll>
+					<label>[B][UPPERCASE][COLOR TextPrimary]$INFO[Container(5100).ListItem.Label][/COLOR][/UPPERCASE][/B]$INFO[Container(5100).ListItem.Plot,  •  ]  •  TV Direct France</label>
+				</control>
+			</control>
+
+			<!-- Section Header -->
+			<control type="label">
+				<left>64</left>
+				<top>144</top>
+				<width>900</width>
+				<height>26</height>
+				<font>font14_bold</font>
+				<textcolor>TextPrimary</textcolor>
+				<label>CHAÎNES FRANÇAISES EN DIRECT</label>
+			</control>
+			<control type="label">
+				<right>64</right>
+				<top>144</top>
+				<width>400</width>
+				<height>26</height>
+				<font>font12</font>
+				<textcolor>AccentCyan</textcolor>
+				<align>right</align>
+				<label>CHARGEMENT DES CHAÎNES...</label>
+				<visible>Container(5100).IsUpdating</visible>
+			</control>
+
+			<!-- Square Grid of All French Live TV Channels (6 columns x 3 rows visible, scrollable) -->
+			<control type="panel" id="5100">
+				<left>56</left>
+				<top>178</top>
+				<width>1792</width>
+				<height>696</height>
+				<orientation>vertical</orientation>
+				<pagecontrol>60</pagecontrol>
+				<scrolltime tween="cubic" easing="out">180</scrolltime>
+				<onup>9000</onup>
+				<ondown>5300</ondown>
+				<onright>60</onright>
+
+				<itemlayout width="298" height="232">
+					<control type="group">
+						<left>8</left>
+						<top>8</top>
+						<width>276</width>
+						<height>214</height>
+						<!-- Matte Square Tile -->
+						<control type="image">
+							<left>0</left>
+							<top>0</top>
+							<width>276</width>
+							<height>174</height>
+							<texture colordiffuse="CardBg">white.png</texture>
+						</control>
+						<!-- Channel Logo Centered -->
+						<control type="image">
+							<left>28</left>
+							<top>20</top>
+							<width>220</width>
+							<height>134</height>
+							<texture background="true" fallback="icons/tv.png">$INFO[ListItem.Icon]</texture>
+							<aspectratio>keep</aspectratio>
+						</control>
+						<!-- 1px Subtle Square Border -->
+						<control type="image">
+							<left>0</left>
+							<top>0</top>
+							<width>276</width>
+							<height>174</height>
+							<texture border="2">border_card.png</texture>
+						</control>
+						<!-- Channel Name -->
+						<control type="label">
+							<left>0</left>
+							<top>180</top>
+							<width>276</width>
+							<height>28</height>
+							<font>font13</font>
+							<textcolor>TextSecondary</textcolor>
+							<align>center</align>
+							<label>$INFO[ListItem.Label]</label>
+						</control>
+					</control>
+				</itemlayout>
+
+				<focusedlayout width="298" height="232">
+					<control type="group">
+						<left>8</left>
+						<top>8</top>
+						<width>276</width>
+						<height>214</height>
+						<include>CardFocusZoom</include>
+						<control type="image">
+							<left>0</left>
+							<top>0</top>
+							<width>276</width>
+							<height>174</height>
+							<texture colordiffuse="CardBgFocus">white.png</texture>
+						</control>
+						<control type="image">
+							<left>28</left>
+							<top>20</top>
+							<width>220</width>
+							<height>134</height>
+							<texture background="true" fallback="icons/tv.png">$INFO[ListItem.Icon]</texture>
+							<aspectratio>keep</aspectratio>
+						</control>
+						<!-- 3px Electric Cyan Focus Frame -->
+						<control type="image">
+							<left>0</left>
+							<top>0</top>
+							<width>276</width>
+							<height>174</height>
+							<texture border="4">border_focus.png</texture>
+							<visible>Control.HasFocus(5100)</visible>
+						</control>
+						<control type="image">
+							<left>0</left>
+							<top>0</top>
+							<width>276</width>
+							<height>174</height>
+							<texture border="2">border_card.png</texture>
+							<visible>!Control.HasFocus(5100)</visible>
+						</control>
+						<control type="label">
+							<left>0</left>
+							<top>180</top>
+							<width>276</width>
+							<height>28</height>
+							<font>font14_bold</font>
+							<textcolor>AccentCyan</textcolor>
+							<align>center</align>
+							<scroll>true</scroll>
+							<label>$INFO[ListItem.Label]</label>
+						</control>
+					</control>
+				</focusedlayout>
+
+				<content target="videos">plugin://plugin.video.vstream/?site=vavoo&amp;function=showLiveTV&amp;group=France&amp;siteUrl=https%3A%2F%2Fvavoo.cc%2Flive%2Fcatalog%2Flive%2Fchannels.json</content>
+			</control>
+
+			<!-- Vertical Scrollbar -->
+			<control type="scrollbar" id="60">
+				<right>44</right>
+				<top>186</top>
+				<width>6</width>
+				<height>680</height>
+				<onleft>5100</onleft>
+			</control>
+
+			<!-- BOTTOM BAR: CATÉGORIES DIRECT -->
+			<control type="group">
+				<left>64</left>
+				<top>896</top>
+				<width>1792</width>
+				<height>92</height>
+
+				<control type="label">
+					<left>0</left>
+					<top>0</top>
+					<width>700</width>
+					<height>22</height>
+					<font>font13</font>
+					<textcolor>TextSecondary</textcolor>
+					<label>CATÉGORIES TV EN DIRECT</label>
+				</control>
+
+				<control type="grouplist" id="5300">
+					<left>0</left>
+					<top>28</top>
+					<width>1792</width>
+					<height>56</height>
+					<orientation>horizontal</orientation>
+					<itemgap>28</itemgap>
+					<onup>5100</onup>
+					<ondown>9000</ondown>
+
+					<include content="VStreamShortcutButton">
+						<param name="id" value="5301"/>
+						<param name="icon" value="icons/tv.png"/>
+						<param name="label" value="LISTE COMPLÈTE"/>
+						<param name="onclick" value="ActivateWindow(Videos,&quot;plugin://plugin.video.vstream/?site=vavoo&amp;function=showLiveTV&amp;group=France&amp;siteUrl=https%3A%2F%2Fvavoo.cc%2Flive%2Fcatalog%2Flive%2Fchannels.json&quot;,return)"/>
+					</include>
+
+					<include content="VStreamShortcutButton">
+						<param name="id" value="5302"/>
+						<param name="icon" value="icons/star.png"/>
+						<param name="label" value="SPORTS"/>
+						<param name="onclick" value="ActivateWindow(Videos,&quot;plugin://plugin.video.vstream/?site=vavoo&amp;function=showGenresTV&amp;siteUrl=sport&quot;,return)"/>
+					</include>
+
+					<include content="VStreamShortcutButton">
+						<param name="id" value="5303"/>
+						<param name="icon" value="icons/film.png"/>
+						<param name="label" value="DOCUMENTAIRES"/>
+						<param name="onclick" value="ActivateWindow(Videos,&quot;plugin://plugin.video.vstream/?site=vavoo&amp;function=showGenresTV&amp;siteUrl=doc&quot;,return)"/>
+					</include>
+
+					<include content="VStreamShortcutButton">
+						<param name="id" value="5304"/>
+						<param name="icon" value="icons/sparkle.png"/>
+						<param name="label" value="JEUNESSE"/>
+						<param name="onclick" value="ActivateWindow(Videos,&quot;plugin://plugin.video.vstream/?site=vavoo&amp;function=showGenresTV&amp;siteUrl=kid&quot;,return)"/>
+					</include>
+
+					<include content="VStreamShortcutButton">
+						<param name="id" value="5305"/>
+						<param name="icon" value="icons/search.png"/>
+						<param name="label" value="RECHERCHER"/>
+						<param name="onclick" value="ActivateWindow(Videos,&quot;plugin://plugin.video.vstream/?site=vavoo&amp;function=showSearch&amp;siteUrl=https%3A%2F%2Fvavoo.cc%2Flive%2Fcatalog%2Flive%2Fchannels.json&quot;,return)"/>
+					</include>
+
+					<include content="VStreamShortcutButton">
+						<param name="id" value="5306"/>
+						<param name="icon" value="icons/folder.png"/>
+						<param name="label" value="CHAÎNES A-Z"/>
+						<param name="onclick" value="ActivateWindow(Videos,&quot;plugin://plugin.video.vstream/?site=vavoo&amp;function=showAlpha&amp;siteUrl=https%3A%2F%2Fvavoo.cc%2Flive%2Fcatalog%2Flive%2Fchannels.json&quot;,return)"/>
+					</include>
+				</control>
+			</control>
+
+			<include>TechnicalFooter</include>
+		</control>
+	</controls>
+</window>

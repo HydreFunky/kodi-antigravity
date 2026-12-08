@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window>
+	<defaultcontrol always="true">9100</defaultcontrol>
+	<controls>
+		<include>GlobalBackground</include>
+
+		<control type="group">
+			<include>WindowOpenCloseAnim</include>
+
+			<!-- Top Navigation Bar -->
+			<include content="TopNavigationBar">
+				<param name="active_tab" value="settings"/>
+			</include>
+
+			<!-- Section Heading -->
+			<control type="label">
+				<left>64</left>
+				<top>104</top>
+				<width>1200</width>
+				<height>38</height>
+				<font>font20_bold</font>
+				<textcolor>TextPrimary</textcolor>
+				<label>PARAMÈTRES SYSTÈME &amp; ANTIGRAVITY</label>
+			</control>
+			<control type="label">
+				<left>64</left>
+				<top>144</top>
+				<width>1200</width>
+				<height>26</height>
+				<font>font13</font>
+				<textcolor>TextSecondary</textcolor>
+				<label>Configurez Kodi, votre matériel, vos extensions et les flux widgets vStream du skin Antigravity.</label>
+			</control>
+
+			<!-- Square Matte Settings Grid (4 columns x 3 rows) -->
+			<control type="panel" id="9100">
+				<left>64</left>
+				<top>196</top>
+				<width>1792</width>
+				<height>780</height>
+				<orientation>vertical</orientation>
+				<onup>9000</onup>
+
+				<itemlayout width="452" height="210">
+					<control type="group">
+						<left>0</left>
+						<top>0</top>
+						<width>432</width>
+						<height>188</height>
+						<control type="image">
+							<left>0</left>
+							<top>0</top>
+							<width>432</width>
+							<height>188</height>
+							<texture colordiffuse="CardBg">white.png</texture>
+						</control>
+						<control type="image">
+							<left>0</left>
+							<top>0</top>
+							<width>432</width>
+							<height>188</height>
+							<texture border="2">border_card.png</texture>
+						</control>
+						<control type="label">
+							<left>24</left>
+							<top>28</top>
+							<width>384</width>
+							<height>34</height>
+							<font>font18_bold</font>
+							<textcolor>TextPrimary</textcolor>
+							<label>$INFO[ListItem.Label]</label>
+						</control>
+						<control type="textbox">
+							<left>24</left>
+							<top>72</top>
+							<width>384</width>
+							<height>92</height>
+							<font>font13</font>
+							<textcolor>TextSecondary</textcolor>
+							<label>$INFO[ListItem.Label2]</label>
+						</control>
+					</control>
+				</itemlayout>
+
+				<focusedlayout width="452" height="210">
+					<control type="group">
+						<left>0</left>
+						<top>0</top>
+						<width>432</width>
+						<height>188</height>
+						<control type="image">
+							<left>0</left>
+							<top>0</top>
+							<width>432</width>
+							<height>188</height>
+							<texture colordiffuse="CardBgFocus">white.png</texture>
+						</control>
+						<control type="image">
+							<left>0</left>
+							<top>0</top>
+							<width>432</width>
+							<height>188</height>
+							<texture border="4">border_focus.png</texture>
+						</control>
+						<control type="label">
+							<left>24</left>
+							<top>28</top>
+							<width>384</width>
+							<height>34</height>
+							<font>font18_bold</font>
+							<textcolor>AccentCyan</textcolor>
+							<label>$INFO[ListItem.Label]</label>
+						</control>
+						<control type="textbox">
+							<left>24</left>
+							<top>72</top>
+							<width>384</width>
+							<height>92</height>
+							<font>font13</font>
+							<textcolor>TextPrimary</textcolor>
+							<label>$INFO[ListItem.Label2]</label>
+						</control>
+					</control>
+				</focusedlayout>
+
+				<content>
+					<item>
+						<label>THÈME ANTIGRAVITY</label>
+						<label2>Personnaliser les URLs des widgets vStream, la source locale de secours et les options visuelles.</label2>
+						<onclick>ActivateWindow(SkinSettings)</onclick>
+					</item>
+					<item>
+						<label>INTERFACE</label>
+						<label2>Apparence, langue régionale, polices, écran de veille et options de démarrage.</label2>
+						<onclick>ActivateWindow(InterfaceSettings)</onclick>
+					</item>
+					<item>
+						<label>LECTEUR</label>
+						<label2>Décodage vidéo, audio, sous-titres, synchronisation et lecture continue.</label2>
+						<onclick>ActivateWindow(PlayerSettings)</onclick>
+					</item>
+					<item>
+						<label>MÉDIAS</label>
+						<label2>Médiathèques films/séries, sources vidéo, scrapers et nettoyage de base.</label2>
+						<onclick>ActivateWindow(MediaSettings)</onclick>
+					</item>
+					<item>
+						<label>EXTENSIONS</label>
+						<label2>Installer depuis un fichier Zip, gérer vStream et mettre à jour vos dépôts.</label2>
+						<onclick>ActivateWindow(AddonBrowser)</onclick>
+					</item>
+					<item>
+						<label>SYSTÈME</label>
+						<label2>Affichage 1080p/4K, sortie audio, périphériques, réseau et gestion d'énergie.</label2>
+						<onclick>ActivateWindow(SystemSettings)</onclick>
+					</item>
+					<item>
+						<label>SERVICES</label>
+						<label2>Contrôle distant, UPnP/DLNA, SMB, serveur web et partage réseau.</label2>
+						<onclick>ActivateWindow(ServiceSettings)</onclick>
+					</item>
+					<item>
+						<label>GESTIONNAIRE DE FICHIERS</label>
+						<label2>Parcourir les dossiers locaux, sources réseau et archives ZIP.</label2>
+						<onclick>ActivateWindow(FileManager)</onclick>
+					</item>
+					<item>
+						<label>INFORMATIONS SYSTÈME</label>
+						<label2>Version de Kodi, matériel GPU/CPU, stockage et adresse IP réseau.</label2>
+						<onclick>ActivateWindow(SystemInfo)</onclick>
+					</item>
+					<item>
+						<label>QUITTER KODI</label>
+						<label2>Fermer proprement l'application Kodi.</label2>
+						<onclick>Quit()</onclick>
+					</item>
+				</content>
+			</control>
+
+			<include>TechnicalFooter</include>
+		</control>
+	</controls>
+</window>

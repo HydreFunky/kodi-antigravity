@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window>
+	<defaultcontrol always="true">100</defaultcontrol>
+	<controls>
+		<include>DialogDimmer</include>
+
+		<!-- Full Matte Square Virtual Keyboard (vStream Search Ready) -->
+		<control type="group">
+			<centerleft>50%</centerleft>
+			<centertop>50%</centertop>
+			<width>1380</width>
+			<height>680</height>
+			<include>DialogOpenCloseAnim</include>
+
+			<!-- Outer Frame -->
+			<control type="image">
+				<left>0</left>
+				<top>0</top>
+				<width>1380</width>
+				<height>680</height>
+				<texture colordiffuse="BackgroundPrimary">white.png</texture>
+			</control>
+			<control type="image">
+				<left>0</left>
+				<top>0</top>
+				<width>1380</width>
+				<height>680</height>
+				<texture border="2">border_card.png</texture>
+			</control>
+			<control type="image">
+				<left>0</left>
+				<top>0</top>
+				<width>1380</width>
+				<height>3</height>
+				<texture colordiffuse="AccentCyan">white.png</texture>
+			</control>
+
+			<!-- Header (ID 311) -->
+			<control type="label" id="311">
+				<left>36</left>
+				<top>20</top>
+				<width>1308</width>
+				<height>44</height>
+				<font>font20_bold</font>
+				<textcolor>TextPrimary</textcolor>
+				<align>left</align>
+			</control>
+
+			<!-- Input Box (ID 312) -->
+			<control type="image">
+				<left>36</left>
+				<top>76</top>
+				<width>1308</width>
+				<height>68</height>
+				<texture colordiffuse="TopBarBg">white.png</texture>
+			</control>
+			<control type="image">
+				<left>36</left>
+				<top>76</top>
+				<width>1308</width>
+				<height>68</height>
+				<texture border="2">border_focus_1px.png</texture>
+			</control>
+			<control type="edit" id="312">
+				<left>52</left>
+				<top>76</top>
+				<width>1276</width>
+				<height>68</height>
+				<font>font20_bold</font>
+				<textcolor>TextPrimary</textcolor>
+				<texturefocus/>
+				<texturenofocus/>
+			</control>
+
+			<!-- ROW 1: 100..111 -->
+			<control type="grouplist" id="9101">
+				<left>36</left>
+				<top>174</top>
+				<width>1056</width>
+				<height>76</height>
+				<orientation>horizontal</orientation>
+				<itemgap>8</itemgap>
+				<onup>9105</onup>
+				<ondown>9102</ondown>
+				<onright>9200</onright>
+
+				<control type="button" id="100"><width>80</width><height>72</height><align>center</align><textoffsetx>0</textoffsetx><font>font16_bold</font><focusedcolor>Black</focusedcolor><texturefocus colordiffuse="AccentCyan">white.png</texturefocus><texturenofocus colordiffuse="CardBg">white.png</texturenofocus></control>
+				<control type="button" id="101"><width>80</width><height>72</height><align>center</align><textoffsetx>0</textoffsetx><font>font16_bold</font><focusedcolor>Black</focusedcolor><texturefocus colordiffuse="AccentCyan">white.png</texturefocus><texturenofocus colordiffuse="CardBg">white.png</texturenofocus></control>
+				<control type="button" id="102"><width>80</width><height>72</height><align>center</align><textoffsetx>0</textoffsetx><font>font16_bold</font><focusedcolor>Black</focusedcolor><texturefocus colordiffuse="AccentCyan">white.png</texturefocus><texturenofocus colordiffuse="CardBg">white.png</texturenofocus></control>
+				<control type="button" id="103"><width>80</width><height>72</height><align>center</align><textoffsetx>0</textoffsetx><font>font16_bold</font><focusedcolor>Black</focusedcolor><texturefocus colordiffuse="AccentCyan">white.png</texturefocus><texturenofocus colordiffuse="CardBg">white.png</texturenofocus></control>
+				<control type="button" id="104"><width>80</width><height>72</height><align>center</align><textoffsetx>0</textoffsetx><font>font16_bold</font><focusedcolor>Black</focusedcolor><texturefocus colordiffuse="AccentCyan">white.png</texturefocus><texturenofocus colordiffuse="CardBg">white.png</texturenofocus></control>
+				<control type="button" id="105"><width>80</width><height>72</height><align>center</align><textoffsetx>0</textoffsetx><font>font16_bold</font><focusedcolor>Black</focusedcolor><texturefocus colordiffuse="AccentCyan">white.png</texturefocus><texturenofocus colordiffuse="CardBg">white.png</texturenofocus></control>
+				<control type="button" id="106"><width>80</width><height>72</height><align>center</align><textoffsetx>0</textoffsetx><font>font16_bold</font><focusedcolor>Black</focusedcolor><texturefocus colordiffuse="AccentCyan">white.png</texturefocus><texturenofocus colordiffuse="CardBg">white.png</texturenofocus></control>
+				<control type="button" id="107"><width>80</width><height>72</height><align>center</align><textoffsetx>0</textoffsetx><font>font16_bold</font><focusedcolor>Black</focusedcolor><texturefocus colordiffuse="AccentCyan">white.png</texturefocus><texturenofocus colordiffuse="CardBg">white.png</texturenofocus></control>
+				<control type="button" id="108"><width>80</width><height>72</height><align>center</align><textoffsetx>0</textoffsetx><font>font16_bold</font><focusedcolor>Black</focusedcolor><texturefocus colordiffuse="AccentCyan">white.png</texturefocus><texturenofocus colordiffuse="CardBg">white.png</texturenofocus></control>
+				<control type="button" id="109"><width>80</width><height>72</height><align>center</align><textoffsetx>0</textoffsetx><font>font16_bold</font><focusedcolor>Black</focusedcolor><texturefocus colordiffuse="AccentCyan">white.png</texturefocus><texturenofocus colordiffuse="CardBg">white.png</texturenofocus></control>
+				<control type="button" id="110"><width>80</width><height>72</height><align>center</align><textoffsetx>0</textoffsetx><font>font16_bold</font><focusedcolor>Black</focusedcolor><texturefocus colordiffuse="AccentCyan">white.png</texturefocus><texturenofocus colordiffuse="CardBg">white.png</texturenofocus></control>
+				<control type="button" id="111"><width>80</width><height>72</height><align>center</align><textoffsetx>0</textoffsetx><font>font16_bold</font><focusedcolor>Black</focusedcolor><texturefocus colordiffuse="AccentCyan">white.png</texturefocus><texturenofocus colordiffuse="CardBg">white.png</texturenofocus></control>
+			</control>
+
+			<!-- ROW 2: 120..131 -->
+			<control type="grouplist" id="9102">
+				<left>36</left>
+				<top>258</top>
+				<width>1056</width>
+				<height>76</height>
+				<orientation>horizontal</orientation>
+				<itemgap>8</itemgap>
+				<onup>9101</onup>
+				<ondown>9103</ondown>
+				<onright>9200</onright>
+
+				<control type="button" id="120"><width>80</width><height>72</height><align>center</align><textoffsetx>0</textoffsetx><font>font16_bold</font><focusedcolor>Black</focusedcolor><texturefocus colordiffuse="AccentCyan">white.png</texturefocus><texturenofocus colordiffuse="CardBg">white.png</texturenofocus></control>
+				<control type="button" id="121"><width>80</width><height>72</height><align>center</align><textoffsetx>0</textoffsetx><font>font16_bold</font><focusedcolor>Black</focusedcolor><texturefocus colordiffuse="AccentCyan">white.png</texturefocus><texturenofocus colordiffuse="CardBg">white.png</texturenofocus></control>
+				<control type="button" id="122"><width>80</width><height>72</height><align>center</align><textoffsetx>0</textoffsetx><font>font16_bold</font><focusedcolor>Black</focusedcolor><texturefocus colordiffuse="AccentCyan">white.png</texturefocus><texturenofocus colordiffuse="CardBg">white.png</texturenofocus></control>
+				<control type="button" id="123"><width>80</width><height>72</height><align>center</align><textoffsetx>0</textoffsetx><font>font16_bold</font><focusedcolor>Black</focusedcolor><texturefocus colordiffuse="AccentCyan">white.png</texturefocus><texturenofocus colordiffuse="CardBg">white.png</texturenofocus></control>
+				<control type="button" id="124"><width>80</width><height>72</height><align>center</align><textoffsetx>0</textoffsetx><font>font16_bold</font><focusedcolor>Black</focusedcolor><texturefocus colordiffuse="AccentCyan">white.png</texturefocus><texturenofocus colordiffuse="CardBg">white.png</texturenofocus></control>
+				<control type="button" id="125"><width>80</width><height>72</height><align>center</align><textoffsetx>0</textoffsetx><font>font16_bold</font><focusedcolor>Black</focusedcolor><texturefocus colordiffuse="AccentCyan">white.png</texturefocus><texturenofocus colordiffuse="CardBg">white.png</texturenofocus></control>
+				<control type="button" id="126"><width>80</width><height>72</height><align>center</align><textoffsetx>0</textoffsetx><font>font16_bold</font><focusedcolor>Black</focusedcolor><texturefocus colordiffuse="AccentCyan">white.png</texturefocus><texturenofocus colordiffuse="CardBg">white.png</texturenofocus></control>
+				<control type="button" id="127"><width>80</width><height>72</height><align>center</align><textoffsetx>0</textoffsetx><font>font16_bold</font><focusedcolor>Black</focusedcolor><texturefocus colordiffuse="AccentCyan">white.png</texturefocus><texturenofocus colordiffuse="CardBg">white.png</texturenofocus></control>
+				<control type="button" id="128"><width>80</width><height>72</height><align>center</align><textoffsetx>0</textoffsetx><font>font16_bold</font><focusedcolor>Black</focusedcolor><texturefocus colordiffuse="AccentCyan">white.png</texturefocus><texturenofocus colordiffuse="CardBg">white.png</texturenofocus></control>
+				<control type="button" id="129"><width>80</width><height>72</height><align>center</align><textoffsetx>0</textoffsetx><font>font16_bold</font><focusedcolor>Black</focusedcolor><texturefocus colordiffuse="AccentCyan">white.png</texturefocus><texturenofocus colordiffuse="CardBg">white.png</texturenofocus></control>
+				<control type="button" id="130"><width>80</width><height>72</height><align>center</align><textoffsetx>0</textoffsetx><font>font16_bold</font><focusedcolor>Black</focusedcolor><texturefocus colordiffuse="AccentCyan">white.png</texturefocus><texturenofocus colordiffuse="CardBg">white.png</texturenofocus></control>
+				<control type="button" id="131"><width>80</width><height>72</height><align>center</align><textoffsetx>0</textoffsetx><font>font16_bold</font><focusedcolor>Black</focusedcolor><texturefocus colordiffuse="AccentCyan">white.png</texturefocus><texturenofocus colordiffuse="CardBg">white.png</texturenofocus></control>
+			</control>
+
+			<!-- ROW 3: 140..151 -->
+			<control type="grouplist" id="9103">
+				<left>36</left>
+				<top>342</top>
+				<width>1056</width>
+				<height>76</height>
+				<orientation>horizontal</orientation>
+				<itemgap>8</itemgap>
+				<onup>9102</onup>
+				<ondown>9104</ondown>
+				<onright>9200</onright>
+
+				<control type="button" id="140"><width>80</width><height>72</height><align>center</align><textoffsetx>0</textoffsetx><font>font16_bold</font><focusedcolor>Black</focusedcolor><texturefocus colordiffuse="AccentCyan">white.png</texturefocus><texturenofocus colordiffuse="CardBg">white.png</texturenofocus></control>
+				<control type="button" id="141"><width>80</width><height>72</height><align>center</align><textoffsetx>0</textoffsetx><font>font16_bold</font><focusedcolor>Black</focusedcolor><texturefocus colordiffuse="AccentCyan">white.png</texturefocus><texturenofocus colordiffuse="CardBg">white.png</texturenofocus></control>
+				<control type="button" id="142"><width>80</width><height>72</height><align>center</align><textoffsetx>0</textoffsetx><font>font16_bold</font><focusedcolor>Black</focusedcolor><texturefocus colordiffuse="AccentCyan">white.png</texturefocus><texturenofocus colordiffuse="CardBg">white.png</texturenofocus></control>
+				<control type="button" id="143"><width>80</width><height>72</height><align>center</align><textoffsetx>0</textoffsetx><font>font16_bold</font><focusedcolor>Black</focusedcolor><texturefocus colordiffuse="AccentCyan">white.png</texturefocus><texturenofocus colordiffuse="CardBg">white.png</texturenofocus></control>
+				<control type="button" id="144"><width>80</width><height>72</height><align>center</align><textoffsetx>0</textoffsetx><font>font16_bold</font><focusedcolor>Black</focusedcolor><texturefocus colordiffuse="AccentCyan">white.png</texturefocus><texturenofocus colordiffuse="CardBg">white.png</texturenofocus></control>
+				<control type="button" id="145"><width>80</width><height>72</height><align>center</align><textoffsetx>0</textoffsetx><font>font16_bold</font><focusedcolor>Black</focusedcolor><texturefocus colordiffuse="AccentCyan">white.png</texturefocus><texturenofocus colordiffuse="CardBg">white.png</texturenofocus></control>
+				<control type="button" id="146"><width>80</width><height>72</height><align>center</align><textoffsetx>0</textoffsetx><font>font16_bold</font><focusedcolor>Black</focusedcolor><texturefocus colordiffuse="AccentCyan">white.png</texturefocus><texturenofocus colordiffuse="CardBg">white.png</texturenofocus></control>
+				<control type="button" id="147"><width>80</width><height>72</height><align>center</align><textoffsetx>0</textoffsetx><font>font16_bold</font><focusedcolor>Black</focusedcolor><texturefocus colordiffuse="AccentCyan">white.png</texturefocus><texturenofocus colordiffuse="CardBg">white.png</texturenofocus></control>
+				<control type="button" id="148"><width>80</width><height>72</height><align>center</align><textoffsetx>0</textoffsetx><font>font16_bold</font><focusedcolor>Black</focusedcolor><texturefocus colordiffuse="AccentCyan">white.png</texturefocus><texturenofocus colordiffuse="CardBg">white.png</texturenofocus></control>
+				<control type="button" id="149"><width>80</width><height>72</height><align>center</align><textoffsetx>0</textoffsetx><font>font16_bold</font><focusedcolor>Black</focusedcolor><texturefocus colordiffuse="AccentCyan">white.png</texturefocus><texturenofocus colordiffuse="CardBg">white.png</texturenofocus></control>
+				<control type="button" id="150"><width>80</width><height>72</height><align>center</align><textoffsetx>0</textoffsetx><font>font16_bold</font><focusedcolor>Black</focusedcolor><texturefocus colordiffuse="AccentCyan">white.png</texturefocus><texturenofocus colordiffuse="CardBg">white.png</texturenofocus></control>
+				<control type="button" id="151"><width>80</width><height>72</height><align>center</align><textoffsetx>0</textoffsetx><font>font16_bold</font><focusedcolor>Black</focusedcolor><texturefocus colordiffuse="AccentCyan">white.png</texturefocus><texturenofocus colordiffuse="CardBg">white.png</texturenofocus></control>
+			</control>
+
+			<!-- ROW 4: 160..171 -->
+			<control type="grouplist" id="9104">
+				<left>36</left>
+				<top>426</top>
+				<width>1056</width>
+				<height>76</height>
+				<orientation>horizontal</orientation>
+				<itemgap>8</itemgap>
+				<onup>9103</onup>
+				<ondown>9105</ondown>
+				<onright>9200</onright>
+
+				<control type="button" id="160"><width>80</width><height>72</height><align>center</align><textoffsetx>0</textoffsetx><font>font16_bold</font><focusedcolor>Black</focusedcolor><texturefocus colordiffuse="AccentCyan">white.png</texturefocus><texturenofocus colordiffuse="CardBg">white.png</texturenofocus></control>
+				<control type="button" id="161"><width>80</width><height>72</height><align>center</align><textoffsetx>0</textoffsetx><font>font16_bold</font><focusedcolor>Black</focusedcolor><texturefocus colordiffuse="AccentCyan">white.png</texturefocus><texturenofocus colordiffuse="CardBg">white.png</texturenofocus></control>
+				<control type="button" id="162"><width>80</width><height>72</height><align>center</align><textoffsetx>0</textoffsetx><font>font16_bold</font><focusedcolor>Black</focusedcolor><texturefocus colordiffuse="AccentCyan">white.png</texturefocus><texturenofocus colordiffuse="CardBg">white.png</texturenofocus></control>
+				<control type="button" id="163"><width>80</width><height>72</height><align>center</align><textoffsetx>0</textoffsetx><font>font16_bold</font><focusedcolor>Black</focusedcolor><texturefocus colordiffuse="AccentCyan">white.png</texturefocus><texturenofocus colordiffuse="CardBg">white.png</texturenofocus></control>
+				<control type="button" id="164"><width>80</width><height>72</height><align>center</align><textoffsetx>0</textoffsetx><font>font16_bold</font><focusedcolor>Black</focusedcolor><texturefocus colordiffuse="AccentCyan">white.png</texturefocus><texturenofocus colordiffuse="CardBg">white.png</texturenofocus></control>
+				<control type="button" id="165"><width>80</width><height>72</height><align>center</align><textoffsetx>0</textoffsetx><font>font16_bold</font><focusedcolor>Black</focusedcolor><texturefocus colordiffuse="AccentCyan">white.png</texturefocus><texturenofocus colordiffuse="CardBg">white.png</texturenofocus></control>
+				<control type="button" id="166"><width>80</width><height>72</height><align>center</align><textoffsetx>0</textoffsetx><font>font16_bold</font><focusedcolor>Black</focusedcolor><texturefocus colordiffuse="AccentCyan">white.png</texturefocus><texturenofocus colordiffuse="CardBg">white.png</texturenofocus></control>
+				<control type="button" id="167"><width>80</width><height>72</height><align>center</align><textoffsetx>0</textoffsetx><font>font16_bold</font><focusedcolor>Black</focusedcolor><texturefocus colordiffuse="AccentCyan">white.png</texturefocus><texturenofocus colordiffuse="CardBg">white.png</texturenofocus></control>
+				<control type="button" id="168"><width>80</width><height>72</height><align>center</align><textoffsetx>0</textoffsetx><font>font16_bold</font><focusedcolor>Black</focusedcolor><texturefocus colordiffuse="AccentCyan">white.png</texturefocus><texturenofocus colordiffuse="CardBg">white.png</texturenofocus></control>
+				<control type="button" id="169"><width>80</width><height>72</height><align>center</align><textoffsetx>0</textoffsetx><font>font16_bold</font><focusedcolor>Black</focusedcolor><texturefocus colordiffuse="AccentCyan">white.png</texturefocus><texturenofocus colordiffuse="CardBg">white.png</texturenofocus></control>
+				<control type="button" id="170"><width>80</width><height>72</height><align>center</align><textoffsetx>0</textoffsetx><font>font16_bold</font><focusedcolor>Black</focusedcolor><texturefocus colordiffuse="AccentCyan">white.png</texturefocus><texturenofocus colordiffuse="CardBg">white.png</texturenofocus></control>
+				<control type="button" id="171"><width>80</width><height>72</height><align>center</align><textoffsetx>0</textoffsetx><font>font16_bold</font><focusedcolor>Black</focusedcolor><texturefocus colordiffuse="AccentCyan">white.png</texturefocus><texturenofocus colordiffuse="CardBg">white.png</texturenofocus></control>
+			</control>
+
+			<!-- ROW 5: Modifiers + Spacebar + Cursor -->
+			<control type="grouplist" id="9105">
+				<left>36</left>
+				<top>514</top>
+				<width>1056</width>
+				<height>76</height>
+				<orientation>horizontal</orientation>
+				<itemgap>8</itemgap>
+				<onup>9104</onup>
+				<ondown>9101</ondown>
+				<onright>9200</onright>
+
+				<control type="radiobutton" id="302">
+					<width>118</width><height>72</height><align>center</align><textoffsetx>0</textoffsetx><radiowidth>0</radiowidth><radioheight>0</radioheight>
+					<font>font13</font><label>MAJ</label><focusedcolor>Black</focusedcolor>
+					<texturefocus colordiffuse="AccentCyan">white.png</texturefocus><texturenofocus colordiffuse="CardBg">white.png</texturenofocus>
+				</control>
+				<control type="radiobutton" id="303">
+					<width>118</width><height>72</height><align>center</align><textoffsetx>0</textoffsetx><radiowidth>0</radiowidth><radioheight>0</radioheight>
+					<font>font13</font><label>VERR</label><focusedcolor>Black</focusedcolor>
+					<texturefocus colordiffuse="AccentCyan">white.png</texturefocus><texturenofocus colordiffuse="CardBg">white.png</texturenofocus>
+				</control>
+				<control type="radiobutton" id="304">
+					<width>126</width><height>72</height><align>center</align><textoffsetx>0</textoffsetx><radiowidth>0</radiowidth><radioheight>0</radioheight>
+					<font>font13</font><label>SYMB</label><focusedcolor>Black</focusedcolor>
+					<texturefocus colordiffuse="AccentCyan">white.png</texturefocus><texturenofocus colordiffuse="CardBg">white.png</texturenofocus>
+				</control>
+				<control type="button" id="32">
+					<width>380</width><height>72</height><align>center</align><textoffsetx>0</textoffsetx>
+					<font>font14_bold</font><label>ESPACE</label><focusedcolor>Black</focusedcolor>
+					<texturefocus colordiffuse="AccentCyan">white.png</texturefocus><texturenofocus colordiffuse="CardBg">white.png</texturenofocus>
+				</control>
+				<control type="button" id="305">
+					<width>86</width><height>72</height><align>center</align><textoffsetx>0</textoffsetx>
+					<font>font16_bold</font><label>◀</label><focusedcolor>Black</focusedcolor>
+					<texturefocus colordiffuse="AccentCyan">white.png</texturefocus><texturenofocus colordiffuse="CardBg">white.png</texturenofocus>
+				</control>
+				<control type="button" id="306">
+					<width>86</width><height>72</height><align>center</align><textoffsetx>0</textoffsetx>
+					<font>font16_bold</font><label>▶</label><focusedcolor>Black</focusedcolor>
+					<texturefocus colordiffuse="AccentCyan">white.png</texturefocus><texturenofocus colordiffuse="CardBg">white.png</texturenofocus>
+				</control>
+				<control type="button" id="309">
+					<width>94</width><height>72</height><align>center</align><textoffsetx>0</textoffsetx>
+					<font>font12</font><label>LANG</label><focusedcolor>Black</focusedcolor>
+					<texturefocus colordiffuse="AccentCyan">white.png</texturefocus><texturenofocus colordiffuse="CardBg">white.png</texturenofocus>
+				</control>
+			</control>
+
+			<!-- RIGHT ACTION COLUMN: Backspace, OK, Cancel -->
+			<control type="grouplist" id="9200">
+				<left>1116</left>
+				<top>174</top>
+				<width>228</width>
+				<height>420</height>
+				<orientation>vertical</orientation>
+				<itemgap>12</itemgap>
+				<onleft>9101</onleft>
+
+				<control type="button" id="8">
+					<width>228</width>
+					<height>92</height>
+					<align>center</align>
+					<textoffsetx>0</textoffsetx>
+					<font>font14_bold</font>
+					<label>⌫ EFFACER</label>
+					<focusedcolor>Black</focusedcolor>
+					<texturefocus colordiffuse="AccentCyan">white.png</texturefocus>
+					<texturenofocus colordiffuse="CardBg">white.png</texturenofocus>
+				</control>
+				<control type="button" id="300">
+					<width>228</width>
+					<height>148</height>
+					<align>center</align>
+					<textoffsetx>0</textoffsetx>
+					<font>font18_bold</font>
+					<label>VALIDER</label>
+					<focusedcolor>Black</focusedcolor>
+					<textcolor>AccentCyan</textcolor>
+					<texturefocus colordiffuse="AccentCyan">white.png</texturefocus>
+					<texturenofocus colordiffuse="CardBg">white.png</texturenofocus>
+				</control>
+				<control type="button" id="301">
+					<width>228</width>
+					<height>92</height>
+					<align>center</align>
+					<textoffsetx>0</textoffsetx>
+					<font>font14_bold</font>
+					<label>ANNULER</label>
+					<focusedcolor>White</focusedcolor>
+					<textcolor>TextSecondary</textcolor>
+					<texturefocus colordiffuse="DangerRed">white.png</texturefocus>
+					<texturenofocus colordiffuse="CardBg">white.png</texturenofocus>
+				</control>
+			</control>
+		</control>
+	</controls>
+</window>

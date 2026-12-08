@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window>
+	<defaultcontrol>1000</defaultcontrol>
+	<coordinates>
+		<left>0</left>
+		<top>0</top>
+	</coordinates>
+	<controls>
+		<include>DialogDimmer</include>
+
+		<!-- Centered Square Context Menu -->
+		<control type="group">
+			<centerleft>50%</centerleft>
+			<centertop>50%</centertop>
+			<width>520</width>
+			<height>680</height>
+			<include>DialogOpenCloseAnim</include>
+
+			<!-- Auto-sized Background Image (ID 999) -->
+			<control type="image" id="999">
+				<left>0</left>
+				<top>0</top>
+				<width>520</width>
+				<height>680</height>
+				<texture colordiffuse="BackgroundPrimary">white.png</texture>
+			</control>
+			<control type="image">
+				<left>0</left>
+				<top>0</top>
+				<width>520</width>
+				<height>3</height>
+				<texture colordiffuse="AccentCyan">white.png</texture>
+			</control>
+
+			<!-- Context Menu Button List (ID 996) -->
+			<control type="grouplist" id="996">
+				<left>16</left>
+				<top>18</top>
+				<width>488</width>
+				<height>644</height>
+				<itemgap>6</itemgap>
+				<orientation>vertical</orientation>
+				<onup>996</onup>
+				<ondown>996</ondown>
+			</control>
+
+			<!-- Button Template (ID 1000) -->
+			<control type="button" id="1000">
+				<left>0</left>
+				<top>0</top>
+				<width>488</width>
+				<height>52</height>
+				<font>font14</font>
+				<align>left</align>
+				<textoffsetx>20</textoffsetx>
+				<textcolor>TextPrimary</textcolor>
+				<focusedcolor>Black</focusedcolor>
+				<texturefocus colordiffuse="AccentCyan">white.png</texturefocus>
+				<texturenofocus colordiffuse="CardBg">white.png</texturenofocus>
+			</control>
+		</control>
+	</controls>
+</window>

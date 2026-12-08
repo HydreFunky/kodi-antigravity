@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window>
+	<controls>
+		<!-- Buffering / Pause Top-Right Minimal Square Indicator -->
+		<control type="group">
+			<right>48</right>
+			<top>36</top>
+			<width>340</width>
+			<height>48</height>
+			<visible>Player.Caching | Player.Paused</visible>
+			<animation effect="fade" time="150">VisibleChange</animation>
+
+			<control type="image">
+				<left>0</left>
+				<top>0</top>
+				<width>340</width>
+				<height>48</height>
+				<texture colordiffuse="OverlayDark">white.png</texture>
+			</control>
+			<control type="image">
+				<left>0</left>
+				<top>0</top>
+				<width>340</width>
+				<height>48</height>
+				<texture border="2">border_card.png</texture>
+			</control>
+			<control type="image">
+				<left>0</left>
+				<top>0</top>
+				<width>4</width>
+				<height>48</height>
+				<texture colordiffuse="AccentCyan">white.png</texture>
+			</control>
+			<control type="label">
+				<left>18</left>
+				<top>0</top>
+				<width>308</width>
+				<height>48</height>
+				<font>font14_bold</font>
+				<textcolor>TextPrimary</textcolor>
+				<align>left</align>
+				<label>MISE EN MÉMOIRE TAMPON ($INFO[Player.CacheLevel]%)</label>
+				<visible>Player.Caching</visible>
+			</control>
+			<control type="label">
+				<left>18</left>
+				<top>0</top>
+				<width>308</width>
+				<height>48</height>
+				<font>font14_bold</font>
+				<textcolor>AccentCyan</textcolor>
+				<align>left</align>
+				<label>LECTURE EN PAUSE</label>
+				<visible>Player.Paused + !Player.Caching</visible>
+			</control>
+		</control>
+
+		<!-- Codec / Technical Info Overlay (pressed 'O') -->
+		<control type="group">
+			<left>48</left>
+			<top>36</top>
+			<width>820</width>
+			<height>130</height>
+			<visible>Player.ShowInfo</visible>
+			<animation effect="fade" time="150">VisibleChange</animation>
+
+			<control type="image">
+				<left>0</left>
+				<top>0</top>
+				<width>820</width>
+				<height>130</height>
+				<texture colordiffuse="OverlayDark">white.png</texture>
+			</control>
+			<control type="image">
+				<left>0</left>
+				<top>0</top>
+				<width>820</width>
+				<height>130</height>
+				<texture border="2">border_card.png</texture>
+			</control>
+			<control type="label">
+				<left>20</left>
+				<top>14</top>
+				<width>780</width>
+				<height>30</height>
+				<font>font16_bold</font>
+				<textcolor>TextPrimary</textcolor>
+				<label>$INFO[VideoPlayer.Title]</label>
+			</control>
+			<control type="label">
+				<left>20</left>
+				<top>52</top>
+				<width>780</width>
+				<height>28</height>
+				<font>font13</font>
+				<textcolor>AccentCyan</textcolor>
+				<label>VIDÉO : $INFO[VideoPlayer.VideoCodec]  •  $INFO[VideoPlayer.VideoResolution]p  •  AUDIO : $INFO[VideoPlayer.AudioCodec] ($INFO[VideoPlayer.AudioChannels] ch)</label>
+			</control>
+			<control type="label">
+				<left>20</left>
+				<top>84</top>
+				<width>780</width>
+				<height>28</height>
+				<font>font13</font>
+				<textcolor>TextSecondary</textcolor>
+				<label>$INFO[Player.Time] / $INFO[Player.Duration]  •  FIN À $INFO[Player.FinishTime]</label>
+			</control>
+		</control>
+	</controls>
+</window>

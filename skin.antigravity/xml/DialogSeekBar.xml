@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window>
+	<visible>Player.Seeking | Player.DisplayAfterSeek | Player.Paused | Player.Forwarding | Player.Rewinding</visible>
+	<visible>!Window.IsActive(VideoOSD)</visible>
+	<controls>
+		<control type="group">
+			<left>0</left>
+			<bottom>0</bottom>
+			<width>1920</width>
+			<height>110</height>
+			<animation effect="fade" time="150">VisibleChange</animation>
+
+			<control type="image">
+				<left>0</left>
+				<top>0</top>
+				<width>1920</width>
+				<height>110</height>
+				<texture colordiffuse="OverlayDark">white.png</texture>
+			</control>
+			<control type="image">
+				<left>0</left>
+				<top>0</top>
+				<width>1920</width>
+				<height>1</height>
+				<texture colordiffuse="BorderSubtle">white.png</texture>
+			</control>
+
+			<control type="label">
+				<left>64</left>
+				<top>18</top>
+				<width>1200</width>
+				<height>32</height>
+				<font>font16_bold</font>
+				<textcolor>TextPrimary</textcolor>
+				<label>[UPPERCASE]$INFO[VideoPlayer.Title][/UPPERCASE]</label>
+			</control>
+			<control type="label">
+				<right>64</right>
+				<top>18</top>
+				<width>520</width>
+				<height>32</height>
+				<font>font14</font>
+				<textcolor>TextSecondary</textcolor>
+				<align>right</align>
+				<label>[COLOR AccentCyan]$INFO[Player.Time][/COLOR]  /  $INFO[Player.Duration]</label>
+			</control>
+
+			<!-- Square 6px Electric Cyan Progress Bar -->
+			<control type="progress">
+				<left>64</left>
+				<top>68</top>
+				<width>1792</width>
+				<height>6</height>
+				<info>Player.Progress</info>
+			</control>
+		</control>
+	</controls>
+</window>

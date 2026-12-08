@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<addon id="skin.antigravity" version="1.0.0" name="Antigravity" provider-name="Antigravity">
+	<requires>
+		<import addon="xbmc.gui" version="5.17.0"/>
+	</requires>
+	<extension point="xbmc.gui.skin" debugging="false" effectslowdown="1.0">
+		<res width="1920" height="1080" aspect="16:9" default="true" folder="xml"/>
+	</extension>
+	<extension point="xbmc.addon.metadata">
+		<platform>all</platform>
+		<license>GNU GENERAL PUBLIC LICENSE Version 3</license>
+		<summary lang="fr_FR">Skin Kodi minimaliste, sombre, mat et strictement carré, optimisé pour vStream.</summary>
+		<summary lang="en_GB">Minimalist, dark, matte and strictly square Kodi skin, optimized for vStream.</summary>
+		<description lang="fr_FR">Antigravity v1.0 est un habillage Kodi basé sur la charte « Matte Charcoal / Horizontal Strip » (angles droits 90°, zéro bord arrondi, accent cyan électrique) conçu pour une navigation fluide à la télécommande et une intégration directe de plugin.video.vstream.</description>
+		<description lang="en_GB">Antigravity v1.0 is a Kodi skin built around the "Matte Charcoal / Horizontal Strip" design system (strict 90° sharp corners, zero border-radius, electric cyan focus accent) tailored for smooth remote navigation and direct vStream integration.</description>
+		<assets>
+			<icon>resources/icon.png</icon>
+			<fanart>resources/fanart.jpg</fanart>
+		</assets>
+	</extension>
+</addon>

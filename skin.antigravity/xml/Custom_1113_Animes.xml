@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window type="window" id="1113">
+	<defaultcontrol always="true">5100</defaultcontrol>
+	<controls>
+		<include>GlobalBackground</include>
+
+		<control type="group">
+			<include>WindowOpenCloseAnim</include>
+
+			<!-- Top Navigation Bar (DESSINS ANIMÉS active) -->
+			<include content="TopNavigationBar">
+				<param name="active_tab" value="animes"/>
+			</include>
+
+			<!-- Dynamic Info Strip -->
+			<control type="group">
+				<left>64</left>
+				<top>82</top>
+				<width>1792</width>
+				<height>48</height>
+				<control type="image">
+					<left>0</left>
+					<top>0</top>
+					<width>1792</width>
+					<height>48</height>
+					<texture colordiffuse="CardBg">white.png</texture>
+				</control>
+				<control type="image">
+					<left>0</left>
+					<top>0</top>
+					<width>1792</width>
+					<height>48</height>
+					<texture border="2">border_card.png</texture>
+				</control>
+				<control type="label">
+					<left>22</left>
+					<top>0</top>
+					<width>1748</width>
+					<height>48</height>
+					<font>font14</font>
+					<textcolor>TextSecondary</textcolor>
+					<scroll>true</scroll>
+					<label>[B][UPPERCASE][COLOR TextPrimary]$VAR[FocusedBannerTitle][/COLOR][/UPPERCASE][/B]$VAR[FocusedBannerMeta]</label>
+				</control>
+			</control>
+
+			<!-- ROW 1: DERNIERS AJOUTS — FILMS D'ANIMATION (PasteBin fff5fe57 -> pasteID=3) -->
+			<include content="HubPosterStrip">
+				<param name="id" value="5100"/>
+				<param name="top" value="144"/>
+				<param name="title" value="DERNIERS AJOUTS — FILMS D'ANIMATION (PasteBin)"/>
+				<param name="content_path" value="plugin://plugin.video.vstream/?site=pastebin&amp;function=showMovies&amp;siteUrl=https%3A%2F%2Fpaste.lesalkodiques.com%2Fraw%2F%26numPage%3D1%26sMedia%3Dfilm%26bNews%3DTrue%26pasteID%3D3"/>
+				<param name="onup" value="9000"/>
+				<param name="ondown" value="5200"/>
+			</include>
+
+			<!-- ROW 2: DERNIERS AJOUTS — SÉRIES D'ANIMATION (PasteBin fff5fe57 -> pasteID=3) -->
+			<include content="HubPosterStrip">
+				<param name="id" value="5200"/>
+				<param name="top" value="522"/>
+				<param name="title" value="DERNIERS AJOUTS — SÉRIES D'ANIMATION (PasteBin)"/>
+				<param name="content_path" value="plugin://plugin.video.vstream/?site=pastebin&amp;function=showMovies&amp;siteUrl=https%3A%2F%2Fpaste.lesalkodiques.com%2Fraw%2F%26numPage%3D1%26sMedia%3Dserie%26bNews%3DTrue%26pasteID%3D3"/>
+				<param name="onup" value="5100"/>
+				<param name="ondown" value="5300"/>
+			</include>
+
+			<!-- BOTTOM BAR: PARCOURIR DESSINS ANIMÉS -->
+			<control type="group">
+				<left>64</left>
+				<top>900</top>
+				<width>1792</width>
+				<height>88</height>
+
+				<control type="label">
+					<left>0</left>
+					<top>0</top>
+					<width>700</width>
+					<height>22</height>
+					<font>font13</font>
+					<textcolor>TextSecondary</textcolor>
+					<label>PARCOURIR DESSINS ANIMÉS (PasteBin fff5fe57)</label>
+				</control>
+
+				<control type="grouplist" id="5300">
+					<left>0</left>
+					<top>28</top>
+					<width>1792</width>
+					<height>56</height>
+					<orientation>horizontal</orientation>
+					<itemgap>28</itemgap>
+					<onup>5200</onup>
+					<ondown>9000</ondown>
+
+					<include content="VStreamShortcutButton">
+						<param name="id" value="5301"/>
+						<param name="icon" value="icons/search.png"/>
+						<param name="label" value="RECHERCHER"/>
+						<param name="onclick" value="ActivateWindow(Videos,&quot;plugin://plugin.video.vstream/?site=pastebin&amp;function=showSearch&amp;siteUrl=https%3A%2F%2Fpaste.lesalkodiques.com%2Fraw%2F%26pasteID%3D3%26sMedia%3Dfilm%26sSearch%3D&quot;,return)"/>
+					</include>
+
+					<include content="VStreamShortcutButton">
+						<param name="id" value="5302"/>
+						<param name="icon" value="icons/sparkle.png"/>
+						<param name="label" value="NOUVEAUX FILMS"/>
+						<param name="onclick" value="ActivateWindow(Videos,&quot;plugin://plugin.video.vstream/?site=pastebin&amp;function=showMovies&amp;siteUrl=https%3A%2F%2Fpaste.lesalkodiques.com%2Fraw%2F%26numPage%3D1%26sMedia%3Dfilm%26sYear%3D2026%26pasteID%3D3&quot;,return)"/>
+					</include>
+
+					<include content="VStreamShortcutButton">
+						<param name="id" value="5303"/>
+						<param name="icon" value="icons/tv.png"/>
+						<param name="label" value="NOUVELLES SÉRIES"/>
+						<param name="onclick" value="ActivateWindow(Videos,&quot;plugin://plugin.video.vstream/?site=pastebin&amp;function=showMovies&amp;siteUrl=https%3A%2F%2Fpaste.lesalkodiques.com%2Fraw%2F%26numPage%3D1%26sMedia%3Dserie%26sYear%3D2026%26pasteID%3D3&quot;,return)"/>
+					</include>
+
+					<include content="VStreamShortcutButton">
+						<param name="id" value="5304"/>
+						<param name="icon" value="icons/film.png"/>
+						<param name="label" value="GENRES"/>
+						<param name="onclick" value="ActivateWindow(Videos,&quot;plugin://plugin.video.vstream/?site=pastebin&amp;function=showGenres&amp;siteUrl=https%3A%2F%2Fpaste.lesalkodiques.com%2Fraw%2F%26numPage%3D1%26sMedia%3Dfilm%26pasteID%3D3&quot;,return)"/>
+					</include>
+
+					<include content="VStreamShortcutButton">
+						<param name="id" value="5305"/>
+						<param name="icon" value="icons/star.png"/>
+						<param name="label" value="ANNÉES"/>
+						<param name="onclick" value="ActivateWindow(Videos,&quot;plugin://plugin.video.vstream/?site=pastebin&amp;function=showYears&amp;siteUrl=https%3A%2F%2Fpaste.lesalkodiques.com%2Fraw%2F%26numPage%3D1%26sMedia%3Dfilm%26pasteID%3D3&quot;,return)"/>
+					</include>
+
+					<include content="VStreamShortcutButton">
+						<param name="id" value="5306"/>
+						<param name="icon" value="icons/folder.png"/>
+						<param name="label" value="TOUS LES MENUS"/>
+						<param name="onclick" value="ActivateWindow(Videos,&quot;plugin://plugin.video.vstream/?site=pastebin&amp;function=showMedia&amp;pasteID=3&quot;,return)"/>
+					</include>
+				</control>
+			</control>
+
+			<include>TechnicalFooter</include>
+		</control>
+	</controls>
+</window>

@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window>
+	<defaultcontrol always="true">9200</defaultcontrol>
+	<controls>
+		<include>GlobalBackground</include>
+
+		<control type="group">
+			<include>WindowOpenCloseAnim</include>
+
+			<include content="TopNavigationBar">
+				<param name="active_tab" value="settings"/>
+			</include>
+
+			<control type="label">
+				<left>64</left>
+				<top>104</top>
+				<width>1200</width>
+				<height>38</height>
+				<font>font20_bold</font>
+				<textcolor>TextPrimary</textcolor>
+				<label>PARAMÈTRES DU THÈME — ANTIGRAVITY v1.0</label>
+			</control>
+			<control type="label">
+				<left>64</left>
+				<top>144</top>
+				<width>1600</width>
+				<height>26</height>
+				<font>font13</font>
+				<textcolor>TextSecondary</textcolor>
+				<label>Personnalisez les URLs des carrousels vStream sur l'écran d'accueil ou basculez vers votre médiathèque locale.</label>
+			</control>
+
+			<!-- Settings Controls Container -->
+			<control type="grouplist" id="9200">
+				<left>64</left>
+				<top>196</top>
+				<width>1260</width>
+				<height>760</height>
+				<orientation>vertical</orientation>
+				<itemgap>14</itemgap>
+				<onup>9000</onup>
+
+				<!-- Option 1: Custom URL for Carousel 1 -->
+				<control type="button" id="9201">
+					<width>1260</width>
+					<height>76</height>
+					<font>font14_bold</font>
+					<label>URL DU CARROUSEL 1 (RÉCEMMENT AJOUTÉS)</label>
+					<label2>$INFO[Skin.String(VStreamWidget1Path)]</label2>
+					<textcolor>TextPrimary</textcolor>
+					<focusedcolor>Black</focusedcolor>
+					<texturefocus colordiffuse="AccentCyan">white.png</texturefocus>
+					<texturenofocus colordiffuse="CardBg">white.png</texturenofocus>
+					<onclick>Skin.SetString(VStreamWidget1Path)</onclick>
+				</control>
+
+				<!-- Option 2: Custom URL for Carousel 2 -->
+				<control type="button" id="9202">
+					<width>1260</width>
+					<height>76</height>
+					<font>font14_bold</font>
+					<label>URL DU CARROUSEL 2 (SÉRIES EN COURS)</label>
+					<label2>$INFO[Skin.String(VStreamWidget2Path)]</label2>
+					<textcolor>TextPrimary</textcolor>
+					<focusedcolor>Black</focusedcolor>
+					<texturefocus colordiffuse="AccentCyan">white.png</texturefocus>
+					<texturenofocus colordiffuse="CardBg">white.png</texturenofocus>
+					<onclick>Skin.SetString(VStreamWidget2Path)</onclick>
+				</control>
+
+				<!-- Option 3: Preset vStream News for Carousel 1 -->
+				<control type="button" id="9203">
+					<width>1260</width>
+					<height>68</height>
+					<font>font14</font>
+					<label>PRÉRÉGLAGE CARROUSEL 1 : NOUVEAUTÉS vSTREAM</label>
+					<label2>plugin://plugin.video.vstream/?site=cHome&amp;function=showMenuNews</label2>
+					<textcolor>TextPrimary</textcolor>
+					<focusedcolor>Black</focusedcolor>
+					<texturefocus colordiffuse="AccentCyan">white.png</texturefocus>
+					<texturenofocus colordiffuse="CardBg">white.png</texturenofocus>
+					<onclick>Skin.SetString(VStreamWidget1Path,plugin://plugin.video.vstream/?site=cHome&amp;function=showMenuNews)</onclick>
+					<onclick>Notification(Antigravity,Carrousel 1 défini sur Nouveautés vStream,3000)</onclick>
+				</control>
+
+				<!-- Option 4: Toggle Force Local Library Fallback -->
+				<control type="radiobutton" id="9204">
+					<width>1260</width>
+					<height>68</height>
+					<font>font14_bold</font>
+					<label>FORCER LA MÉDIATHÈQUE LOCALE (DÉSACTIVER LES FLUX vSTREAM SUR L'ACCUEIL)</label>
+					<radioposx>1210</radioposx>
+					<textcolor>TextPrimary</textcolor>
+					<focusedcolor>Black</focusedcolor>
+					<texturefocus colordiffuse="AccentCyan">white.png</texturefocus>
+					<texturenofocus colordiffuse="CardBg">white.png</texturenofocus>
+					<selected>Skin.HasSetting(UseLocalWidgets)</selected>
+					<onclick>Skin.ToggleSetting(UseLocalWidgets)</onclick>
+				</control>
+
+				<!-- Option 5: Reset Widget URLs to Default -->
+				<control type="button" id="9205">
+					<width>1260</width>
+					<height>68</height>
+					<font>font14_bold</font>
+					<label>RÉINITIALISER LES URLs DES WIDGETS PAR DÉFAUT</label>
+					<textcolor>TextSecondary</textcolor>
+					<focusedcolor>White</focusedcolor>
+					<texturefocus colordiffuse="DangerRed">white.png</texturefocus>
+					<texturenofocus colordiffuse="CardBg">white.png</texturenofocus>
+					<onclick>Skin.Reset(VStreamWidget1Path)</onclick>
+					<onclick>Skin.Reset(VStreamWidget2Path)</onclick>
+					<onclick>Skin.Reset(UseLocalWidgets)</onclick>
+					<onclick>Notification(Antigravity,URLs des widgets réinitialisées,3000)</onclick>
+				</control>
+			</control>
+
+			<!-- Right Info Box -->
+			<control type="group">
+				<left>1356</left>
+				<top>196</top>
+				<width>500</width>
+				<height>410</height>
+				<control type="image">
+					<left>0</left>
+					<top>0</top>
+					<width>500</width>
+					<height>410</height>
+					<texture colordiffuse="CardBg">white.png</texture>
+				</control>
+				<control type="image">
+					<left>0</left>
+					<top>0</top>
+					<width>500</width>
+					<height>410</height>
+					<texture border="2">border_card.png</texture>
+				</control>
+				<control type="image">
+					<left>0</left>
+					<top>0</top>
+					<width>500</width>
+					<height>3</height>
+					<texture colordiffuse="AccentCyan">white.png</texture>
+				</control>
+				<control type="label">
+					<left>24</left>
+					<top>24</top>
+					<width>452</width>
+					<height>30</height>
+					<font>font16_bold</font>
+					<textcolor>AccentCyan</textcolor>
+					<label>URLS vSTREAM ACTIVES</label>
+				</control>
+				<control type="textbox">
+					<left>24</left>
+					<top>68</top>
+					<width>452</width>
+					<height>320</height>
+					<font>font13</font>
+					<textcolor>TextSecondary</textcolor>
+					<label>[B][COLOR TextPrimary]Carrousel 1 :[/COLOR][/B][CR]$VAR[HomeWidget1Path][CR][CR][B][COLOR TextPrimary]Carrousel 2 :[/COLOR][/B][CR]$VAR[HomeWidget2Path][CR][CR]Si un flux vStream est vide ou indisponible, Antigravity bascule automatiquement sur votre médiathèque locale Kodi sans bloquer la navigation.</label>
+				</control>
+			</control>
+
+			<include>TechnicalFooter</include>
+		</control>
+	</controls>
+</window>

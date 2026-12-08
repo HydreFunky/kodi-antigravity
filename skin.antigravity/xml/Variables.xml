@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<includes>
+	<!-- Widget Content Paths (100% PasteBin: pasteID=1 Films 1eda79b1, pasteID=2 Séries 6730992c) -->
+	<variable name="HomeWidget1Path">
+		<value condition="!String.IsEmpty(Skin.String(VStreamWidget1Path))">$INFO[Skin.String(VStreamWidget1Path)]</value>
+		<value condition="System.HasAddon(plugin.video.vstream) + !Skin.HasSetting(UseLocalWidgets)">plugin://plugin.video.vstream/?site=pastebin&amp;function=showMovies&amp;siteUrl=https%3A%2F%2Fpaste.lesalkodiques.com%2Fraw%2F%26numPage%3D1%26sMedia%3Dfilm%26bNews%3DTrue%26pasteID%3D1</value>
+		<value>videodb://recentlyaddedmovies/</value>
+	</variable>
+	<variable name="HomeWidget2Path">
+		<value condition="!String.IsEmpty(Skin.String(VStreamWidget2Path))">$INFO[Skin.String(VStreamWidget2Path)]</value>
+		<value condition="System.HasAddon(plugin.video.vstream) + !Skin.HasSetting(UseLocalWidgets)">plugin://plugin.video.vstream/?site=pastebin&amp;function=showMovies&amp;siteUrl=https%3A%2F%2Fpaste.lesalkodiques.com%2Fraw%2F%26numPage%3D1%26sMedia%3Dserie%26bNews%3DTrue%26pasteID%3D2</value>
+		<value>videodb://inprogresstvshows/</value>
+	</variable>
+
+	<!-- Top Bar Status Indicator -->
+	<variable name="VStreamStatusLabel">
+		<value condition="System.HasAddon(plugin.video.vstream)">[COLOR StatusOnline]■[/COLOR]  vSTREAM CONNECTÉ</value>
+		<value>[COLOR TextMuted]■[/COLOR]  MÉDIATHÈQUE LOCALE</value>
+	</variable>
+
+	<!-- Weather readout (only shown if weather addon actually fetched data) -->
+	<variable name="TopBarWeather">
+		<value condition="Weather.IsFetched + !String.IsEmpty(Weather.Temperature)">  •  $INFO[Weather.Temperature]</value>
+		<value/>
+	</variable>
+
+	<!-- Dynamic Banner: Focused Item Title (Uppercase) -->
+	<variable name="FocusedBannerTitle">
+		<value condition="Control.HasFocus(5100) + !String.IsEmpty(Container(5100).ListItem.Title)">$INFO[Container(5100).ListItem.Title]</value>
+		<value condition="Control.HasFocus(5100) + !String.IsEmpty(Container(5100).ListItem.Label)">$INFO[Container(5100).ListItem.Label]</value>
+		<value condition="Control.HasFocus(5101) + !String.IsEmpty(Container(5101).ListItem.Title)">$INFO[Container(5101).ListItem.Title]</value>
+		<value condition="Control.HasFocus(5101) + !String.IsEmpty(Container(5101).ListItem.Label)">$INFO[Container(5101).ListItem.Label]</value>
+		<value condition="Control.HasFocus(5200) + !String.IsEmpty(Container(5200).ListItem.Title)">$INFO[Container(5200).ListItem.Title]</value>
+		<value condition="Control.HasFocus(5200) + !String.IsEmpty(Container(5200).ListItem.Label)">$INFO[Container(5200).ListItem.Label]</value>
+		<value condition="Control.HasFocus(5201) + !String.IsEmpty(Container(5201).ListItem.Title)">$INFO[Container(5201).ListItem.Title]</value>
+		<value condition="Control.HasFocus(5201) + !String.IsEmpty(Container(5201).ListItem.Label)">$INFO[Container(5201).ListItem.Label]</value>
+		<value condition="Control.HasFocus(5301)">NOUVEAUTÉS vSTREAM</value>
+		<value condition="Control.HasFocus(5302)">FILMS POPULAIRES vSTREAM</value>
+		<value condition="Control.HasFocus(5303)">CATALOGUE FILMS vSTREAM</value>
+		<value condition="Control.HasFocus(5304)">CATALOGUE SÉRIES vSTREAM</value>
+		<value condition="Control.HasFocus(5305)">RECHERCHE GLOBALE vSTREAM</value>
+		<value condition="Control.HasFocus(5306)">MES FAVORIS vSTREAM</value>
+		<value condition="!String.IsEmpty(Container(5100).ListItem.Title)">$INFO[Container(5100).ListItem.Title]</value>
+		<value condition="!String.IsEmpty(Container(5101).ListItem.Title)">$INFO[Container(5101).ListItem.Title]</value>
+		<value>ANTIGRAVITY vSTREAM HUB</value>
+	</variable>
+
+	<!-- Dynamic Banner: Focused Item Metadata String -->
+	<variable name="FocusedBannerMeta">
+		<value condition="Control.HasFocus(5100)">$INFO[Container(5100).ListItem.Year, • ]$INFO[Container(5100).ListItem.Genre, • ]$INFO[Container(5100).ListItem.VideoResolution, • ,p]$INFO[Container(5100).ListItem.Duration, • , min] • vStream Source</value>
+		<value condition="Control.HasFocus(5101)">$INFO[Container(5101).ListItem.Year, • ]$INFO[Container(5101).ListItem.Genre, • ]$INFO[Container(5101).ListItem.VideoResolution, • ,p]$INFO[Container(5101).ListItem.Duration, • , min] • Médiathèque Locale</value>
+		<value condition="Control.HasFocus(5200)">$INFO[Container(5200).ListItem.Year, • ]$INFO[Container(5200).ListItem.Genre, • ]$INFO[Container(5200).ListItem.VideoResolution, • ,p]$INFO[Container(5200).ListItem.Duration, • , min] • vStream Séries</value>
+		<value condition="Control.HasFocus(5201)">$INFO[Container(5201).ListItem.Year, • ]$INFO[Container(5201).ListItem.Genre, • ]$INFO[Container(5201).ListItem.Episode, • Ep. ]$INFO[Container(5201).ListItem.Duration, • , min] • Médiathèque Locale</value>
+		<value condition="Control.HasFocus(5301)"> • Accès direct aux dernières sorties ajoutées sur vStream</value>
+		<value condition="Control.HasFocus(5302)"> • Sélection des films les plus regardés sur vStream</value>
+		<value condition="Control.HasFocus(5303)"> • Parcourir tous les films par genre, année et qualité</value>
+		<value condition="Control.HasFocus(5304)"> • Parcourir toutes les séries TV et saisons complètes</value>
+		<value condition="Control.HasFocus(5305)"> • Recherche multi-sources instantanée sur vStream</value>
+		<value condition="Control.HasFocus(5306)"> • Vos films et séries enregistrés en favoris</value>
+		<value condition="!String.IsEmpty(Container(5100).ListItem.Title)">$INFO[Container(5100).ListItem.Year, • ]$INFO[Container(5100).ListItem.Genre, • ]$INFO[Container(5100).ListItem.VideoResolution, • ,p]$INFO[Container(5100).ListItem.Duration, • , min] • vStream Source</value>
+		<value condition="!String.IsEmpty(Container(5101).ListItem.Title)">$INFO[Container(5101).ListItem.Year, • ]$INFO[Container(5101).ListItem.Genre, • ]$INFO[Container(5101).ListItem.VideoResolution, • ,p]$INFO[Container(5101).ListItem.Duration, • , min] • Médiathèque Locale</value>
+		<value> • Utilisez les flèches pour parcourir vos films, séries et raccourcis vStream</value>
+	</variable>
+
+	<!-- Poster Art Fallback -->
+	<variable name="ItemPosterArt">
+		<value condition="!String.IsEmpty(ListItem.Art(poster))">$INFO[ListItem.Art(poster)]</value>
+		<value condition="!String.IsEmpty(ListItem.Art(thumb))">$INFO[ListItem.Art(thumb)]</value>
+		<value condition="!String.IsEmpty(ListItem.Icon)">$INFO[ListItem.Icon]</value>
+		<value>placeholder_poster.png</value>
+	</variable>
+
+	<!-- Fanart / Landscape Art Fallback -->
+	<variable name="ItemLandscapeArt">
+		<value condition="!String.IsEmpty(ListItem.Art(fanart))">$INFO[ListItem.Art(fanart)]</value>
+		<value condition="!String.IsEmpty(ListItem.Art(landscape))">$INFO[ListItem.Art(landscape)]</value>
+		<value condition="!String.IsEmpty(ListItem.Art(thumb))">$INFO[ListItem.Art(thumb)]</value>
+		<value condition="!String.IsEmpty(ListItem.Icon)">$INFO[ListItem.Icon]</value>
+		<value>placeholder_fanart.png</value>
+	</variable>
+
+	<!-- Video Resolution Badge -->
+	<variable name="VideoResLabel">
+		<value condition="String.IsEqual(ListItem.VideoResolution,4K)">4K UHD</value>
+		<value condition="String.IsEqual(ListItem.VideoResolution,2160)">4K UHD</value>
+		<value condition="String.IsEqual(ListItem.VideoResolution,1080)">1080p</value>
+		<value condition="String.IsEqual(ListItem.VideoResolution,720)">720p</value>
+		<value condition="!String.IsEmpty(ListItem.VideoResolution)">$INFO[ListItem.VideoResolution]p</value>
+		<value/>
+	</variable>
+</includes>

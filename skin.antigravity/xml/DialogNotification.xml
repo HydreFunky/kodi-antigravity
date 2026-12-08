@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window>
+	<controls>
+		<control type="group">
+			<right>48</right>
+			<top>86</top>
+			<width>520</width>
+			<height>88</height>
+			<animation effect="slide" start="560,0" end="0,0" time="180" tween="cubic" easing="out">WindowOpen</animation>
+			<animation effect="slide" start="0,0" end="560,0" time="150" tween="cubic" easing="in">WindowClose</animation>
+
+			<control type="image">
+				<left>0</left>
+				<top>0</top>
+				<width>520</width>
+				<height>88</height>
+				<texture colordiffuse="TopBarBg">white.png</texture>
+			</control>
+			<control type="image">
+				<left>0</left>
+				<top>0</top>
+				<width>520</width>
+				<height>88</height>
+				<texture border="2">border_card.png</texture>
+			</control>
+			<control type="image">
+				<left>0</left>
+				<top>0</top>
+				<width>4</width>
+				<height>88</height>
+				<texture colordiffuse="AccentCyan">white.png</texture>
+			</control>
+
+			<!-- Icon (ID 400) -->
+			<control type="image" id="400">
+				<left>20</left>
+				<top>20</top>
+				<width>48</width>
+				<height>48</height>
+				<aspectratio>keep</aspectratio>
+			</control>
+			<!-- Title (ID 401) -->
+			<control type="label" id="401">
+				<left>84</left>
+				<top>14</top>
+				<width>416</width>
+				<height>28</height>
+				<font>font14_bold</font>
+				<textcolor>TextPrimary</textcolor>
+			</control>
+			<!-- Message (ID 402) -->
+			<control type="label" id="402">
+				<left>84</left>
+				<top>44</top>
+				<width>416</width>
+				<height>26</height>
+				<font>font13</font>
+				<textcolor>TextSecondary</textcolor>
+				<scroll>true</scroll>
+			</control>
+		</control>
+	</controls>
+</window>

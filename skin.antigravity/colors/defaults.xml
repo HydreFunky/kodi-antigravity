@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<colors>
+	<!-- Antigravity Matte Charcoal / Horizontal Strip Palette -->
+	<color name="BackgroundPrimary">FF12151A</color>
+	<color name="TopBarBg">FF0D1014</color>
+	<color name="CardBg">FF191D24</color>
+	<color name="CardBgFocus">FF1F252E</color>
+	<color name="BorderSubtle">FF2A303B</color>
+	<color name="AccentCyan">FF38BDF8</color>
+	<color name="AccentCyanDim">4438BDF8</color>
+	<color name="TextPrimary">FFF3F4F6</color>
+	<color name="TextSecondary">FF9CA3AF</color>
+	<color name="TextMuted">FF6B7280</color>
+	<color name="OverlayDark">DD0D1014</color>
+	<color name="OverlayBackdrop">E612151A</color>
+	<color name="ProgressTrack">FF2A303B</color>
+	<color name="StatusOnline">FF34D399</color>
+	<color name="StatusOffline">FF9CA3AF</color>
+	<color name="DangerRed">FFEF4444</color>
+	<color name="White">FFFFFFFF</color>
+	<color name="Black">FF000000</color>
+	<color name="Transparent">00000000</color>
+</colors>
